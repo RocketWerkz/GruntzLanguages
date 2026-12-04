@@ -743,6 +743,22 @@ The file is looked up beside this language file first, then under the game's Con
   <value>{ACTOR} спрыгивает со стены.</value>
   <comment>{ACTOR} drops down the wall.</comment>
 </data>
+<data name="Chat.DiveOver" xml:space="preserve">
+  <value>{ACTOR} прыгает через преграду ({TARGET}).</value>
+  <comment>{ACTOR} throws themself over the {TARGET}.</comment>
+</data>
+<data name="Chat.DiveOnto" xml:space="preserve">
+  <value>{ACTOR} запрыгивает наверх ({TARGET}).</value>
+  <comment>{ACTOR} throws themself onto the {TARGET}.</comment>
+</data>
+<data name="Chat.DiveLip" xml:space="preserve">
+  <value>{ACTOR} прыгает через край траншеи.</value>
+  <comment>{ACTOR} throws themself across the trench lip.</comment>
+</data>
+<data name="Chat.DiveAboard" xml:space="preserve">
+  <value>{ACTOR} запрыгивает на борт ({TARGET}).</value>
+  <comment>{ACTOR} throws themself aboard the {TARGET}.</comment>
+</data>
 <data name="Chat.WallSlip" xml:space="preserve">
   <value>{ACTOR} срывается с верха стены.</value>
   <comment>{ACTOR} slips off the wall top.</comment>
@@ -1279,6 +1295,14 @@ The file is looked up beside this language file first, then under the game's Con
   <value>{ACTOR} вскрывает пол.</value>
   <comment>{ACTOR} pries up the floor.</comment>
 </data>
+<data name="Chat.BreakFloorStart" xml:space="preserve">
+  <value>{ACTOR} начинает разбивать пол.</value>
+  <comment>{ACTOR} begins breaking up the floor.</comment>
+</data>
+<data name="Chat.BreakFloorDone" xml:space="preserve">
+  <value>{ACTOR} разбивает пол.</value>
+  <comment>{ACTOR} breaks up the floor.</comment>
+</data>
 <data name="Chat.GateNeedsAccess" xml:space="preserve">
   <value>{TARGET}: нужен доступ — {ACCESS}.</value>
   <comment>The {TARGET} needs {ACCESS} access.</comment>
@@ -1444,7 +1468,7 @@ The file is looked up beside this language file first, then under the game's Con
   <comment>RADIO</comment>
 </data>
 <data name="Chat.SayHint" xml:space="preserve">
-  <value>СКАЖИТЕ ЧТО-НИБУДЬ</value>
+  <value>НАПИШИТЕ ЧТО-НИБУДЬ</value>
   <comment>SAY SOMETHING</comment>
 </data>
 <data name="Chat.TransmitHint" xml:space="preserve">
@@ -1808,7 +1832,7 @@ The file is looked up beside this language file first, then under the game's Con
   <comment>combine</comment>
 </data>
 <data name="HoverVerbLabels.StackTakeOne" xml:space="preserve">
-  <value>взять 1</value>
+  <value>взять один</value>
   <comment>take one</comment>
 </data>
 <data name="HoverVerbLabels.StackTakeHalf" xml:space="preserve">
@@ -2052,11 +2076,11 @@ The file is looked up beside this language file first, then under the game's Con
   <comment>remove fuel cell</comment>
 </data>
 <data name="HoverVerbLabels.RecyclerCellIn" xml:space="preserve">
-  <value>вставить элемент</value>
+  <value>вставить батарею</value>
   <comment>insert cell</comment>
 </data>
 <data name="HoverVerbLabels.RecyclerCellOut" xml:space="preserve">
-  <value>извлечь элемент</value>
+  <value>вынуть батарею</value>
   <comment>remove cell</comment>
 </data>
 <data name="HoverVerbLabels.Repair" xml:space="preserve">
@@ -2380,7 +2404,7 @@ The file is looked up beside this language file first, then under the game's Con
   <comment>select level</comment>
 </data>
 <data name="HoverVerbLabels.VehicleConsoleWindow" xml:space="preserve">
-  <value>пульт управления полётом</value>
+  <value>пульт управления</value>
   <comment>flight console</comment>
 </data>
 <data name="HoverVerbLabels.VendorRefillRefill" xml:space="preserve">
@@ -2595,6 +2619,10 @@ The file is looked up beside this language file first, then under the game's Con
   <value>чтобы засыпать: {TOOL}</value>
   <comment>use {TOOL} to fill in</comment>
 </data>
+<data name="HoverName.UseHintBreakUp" xml:space="preserve">
+  <value>чтобы разбить: {TOOL}</value>
+  <comment>use {TOOL} to break up</comment>
+</data>
 <data name="HoverName.UseHintAddRamp" xml:space="preserve">
   <value>для пандуса: {TOOL}</value>
   <comment>use {TOOL} to add a ramp</comment>
@@ -2698,6 +2726,10 @@ The file is looked up beside this language file first, then under the game's Con
 <data name="HoverName.UseHintFillTrench" xml:space="preserve">
   <value>примените к траншее, чтобы засыпать её</value>
   <comment>use on a trench to fill it in</comment>
+</data>
+<data name="HoverName.UseHintBreakGround" xml:space="preserve">
+  <value>примените к камню или твёрдому грунту, чтобы разбить его</value>
+  <comment>use on rock or hard ground to break it up</comment>
 </data>
 <data name="HoverName.UseHintBagsFill" xml:space="preserve">
   <value>примените к земле с инструментом {TOOL}, чтобы наполнить</value>
@@ -3058,6 +3090,10 @@ The file is looked up beside this language file first, then under the game's Con
 <data name="ConstructionPlacement.NotDoorway" xml:space="preserve">
   <value>установки строятся только в дверном проёме</value>
   <comment>mounts build only in a doorway</comment>
+</data>
+<data name="ConstructionPlacement.SeatOrDoorway" xml:space="preserve">
+  <value>нельзя загораживать посадочное место или проём</value>
+  <comment>cannot block a seat or doorway</comment>
 </data>
 <data name="ConstructionPlacement.NoCanvas" xml:space="preserve">
   <value>нужна стена палатки или ДОТа, чтобы повесить</value>
@@ -4064,7 +4100,7 @@ The file is looked up beside this language file first, then under the game's Con
   <comment>Release it before you black out</comment>
 </data>
 <data name="Moodlet.Hint.Entangled" xml:space="preserve">
-  <value>Оттолкнитесь или перережьте провод кусачками</value>
+  <value>Оттолкнитесь или перережьте проволоку кусачками</value>
   <comment>Push clear, or cut the wire with wirecutters</comment>
 </data>
 <data name="Moodlet.Hint.Entangled.Blade" xml:space="preserve">
@@ -5035,6 +5071,18 @@ The file is looked up beside this language file first, then under the game's Con
   <value>ЛАЗАТЬ</value>
   <comment>CLIMB</comment>
 </data>
+<data name="ToggleUi.Chip.Dive" xml:space="preserve">
+  <value>ПРЫЖОК</value>
+  <comment>DIVE</comment>
+</data>
+<data name="ToggleUi.Tip.Toggle" xml:space="preserve">
+  <value>Переключить</value>
+  <comment>Toggle</comment>
+</data>
+<data name="ToggleUi.Tip.Dive" xml:space="preserve">
+  <value>Прыжок</value>
+  <comment>Dive</comment>
+</data>
 <data name="ToggleUi.Chip.Throw" xml:space="preserve">
   <value>БРОСОК</value>
   <comment>THROW</comment>
@@ -5546,6 +5594,14 @@ The file is looked up beside this language file first, then under the game's Con
 <data name="TraitChips.Unit.FirstAidTime" xml:space="preserve">
   <value> ко времени первой помощи</value>
   <comment> First aid time</comment>
+</data>
+<data name="TraitChips.Unit.RockBreakTime" xml:space="preserve">
+  <value> ко времени разбивания камня</value>
+  <comment> Rock breaking time</comment>
+</data>
+<data name="TraitChips.Unit.DollarsPerCrateDismantled" xml:space="preserve">
+  <value> $ за разобранный ящик</value>
+  <comment> Dollars per crate dismantled</comment>
 </data>
 <data name="TraitChips.Marker.DeafToken" xml:space="preserve">
   <value>ГЛУХОТА</value>
@@ -6648,7 +6704,7 @@ The file is looked up beside this language file first, then under the game's Con
   <comment>RACK {COUNT} / {MAX}</comment>
 </data>
 <data name="ChemMaster.EmptySocketLine" xml:space="preserve">
-  <value>ПУСТО - ПОСТАВЬТЕ МЕНЗУРКУ НА АППАРАТ</value>
+  <value>НЕТ - ПОСТАВЬТЕ МЕНЗУРКУ В АППАРАТ</value>
   <comment>NONE - USE A BEAKER ON THE MACHINE</comment>
 </data>
 <data name="ChemMaster.EmptyBufferLine" xml:space="preserve">
@@ -6740,7 +6796,7 @@ The file is looked up beside this language file first, then under the game's Con
   <comment>[ Electrical Fault ]</comment>
 </data>
 <data name="ApcReadout.FullyCharged" xml:space="preserve">
-  <value>[ ЗАРЯЖЕНА ]</value>
+  <value>[ ПОЛНЫЙ ЗАРЯД ]</value>
   <comment>[ Fully Charged ]</comment>
 </data>
 <data name="ApcReadout.Charging" xml:space="preserve">
@@ -7691,6 +7747,18 @@ The file is looked up beside this language file first, then under the game's Con
   <value>ЗАРЯД {PERCENT}%</value>
   <comment>CHARGE {PERCENT}%</comment>
 </data>
+<data name="ChemDispenser.FeedNoHoseLabel" xml:space="preserve">
+  <value>НЕТ ШЛАНГА</value>
+  <comment>NO HOSE</comment>
+</data>
+<data name="ChemDispenser.FeedDryLabel" xml:space="preserve">
+  <value>БАК ПУСТ</value>
+  <comment>TANK EMPTY</comment>
+</data>
+<data name="ChemDispenser.FeedWrongMixLabel" xml:space="preserve">
+  <value>НЕВЕРНАЯ СМЕСЬ</value>
+  <comment>WRONG MIX</comment>
+</data>
 <data name="ChemHeater.HeaderFallback" xml:space="preserve">
   <value>ХИМНАГРЕВАТЕЛЬ</value>
   <comment>CHEMICAL HEATER</comment>
@@ -7832,7 +7900,7 @@ The file is looked up beside this language file first, then under the game's Con
   <comment>REACTING // {NAME}</comment>
 </data>
 <data name="ChemHeater.EmptySocketLine" xml:space="preserve">
-  <value>ПУСТО - ПОСТАВЬТЕ МЕНЗУРКУ НА АППАРАТ</value>
+  <value>НЕТ - ПОСТАВЬТЕ МЕНЗУРКУ В АППАРАТ</value>
   <comment>NONE - USE A BEAKER ON THE MACHINE</comment>
 </data>
 <data name="ChemHeater.NoBeakerLine" xml:space="preserve">
@@ -7920,7 +7988,7 @@ The file is looked up beside this language file first, then under the game's Con
   <comment>CREDIT</comment>
 </data>
 <data name="Vendor.LinkingLabel" xml:space="preserve">
-  <value>ПРИВЯЗКА</value>
+  <value>ПОДКЛЮЧЕНИЕ</value>
   <comment>LINKING</comment>
 </data>
 <data name="Vendor.RefillHint" xml:space="preserve">
@@ -8159,10 +8227,6 @@ The file is looked up beside this language file first, then under the game's Con
   <value>ПРИНИМАЕТ ТОЛЬКО</value>
   <comment>ACCEPTS ONLY</comment>
 </data>
-<data name="ExamineWeapon.AcceptsAnyLine" xml:space="preserve">
-  <value>ПОДХОДИТ ЛЮБОЙ МОДУЛЬ: {MOUNT}</value>
-  <comment>ACCEPTS ANY {MOUNT} ATTACHMENT</comment>
-</data>
 <data name="ExamineWeapon.FootLeft" xml:space="preserve">
   <value>ПЕРЕТАЩИТЕ, ЧТОБЫ ВСТАВИТЬ ИЛИ СНЯТЬ // ПКМ: УБРАТЬ // ПЕРЕКЛЮЧАТЕЛИ: В МЕНЮ</value>
   <comment>DRAG TO FIT OR STRIP // RIGHT CLICK TO REMOVE // TOGGLES VIA CONTEXT MENU</comment>
@@ -8384,7 +8448,7 @@ The file is looked up beside this language file first, then under the game's Con
   <comment>AUTOMATED SUPPLY TELLER</comment>
 </data>
 <data name="Atm.LinkingLabel" xml:space="preserve">
-  <value>СВЯЗЬ</value>
+  <value>ПОДКЛЮЧЕНИЕ</value>
   <comment>LINKING</comment>
 </data>
 <data name="Atm.OperativeLabel" xml:space="preserve">
@@ -8428,7 +8492,7 @@ The file is looked up beside this language file first, then under the game's Con
   <comment>DISPATCH AIRDROP</comment>
 </data>
 <data name="Atm.InsufficientLabel" xml:space="preserve">
-  <value>НЕДОСТАТОЧНО СРЕДСТВ</value>
+  <value>НЕ ХВАТАЕТ СРЕДСТВ</value>
   <comment>INSUFFICIENT FUNDS</comment>
 </data>
 <data name="Atm.AuthorizingLabel" xml:space="preserve">
@@ -9259,6 +9323,10 @@ The file is looked up beside this language file first, then under the game's Con
   <value>Экипаж голосует, кому достанется эта роль</value>
   <comment>The crew is voting on who holds this role</comment>
 </data>
+<data name="LoadoutSelect.LockedRequiresRole" xml:space="preserve">
+  <value>Одно место на каждого игрока в роли: {ROLE}</value>
+  <comment>This role opens one slot for each {ROLE}</comment>
+</data>
 <data name="LoadoutSelect.RoleVoteTitle" xml:space="preserve">
   <value>ВЫБОРЫ: {ROLE}</value>
   <comment>ELECT {ROLE}</comment>
@@ -9352,7 +9420,7 @@ The file is looked up beside this language file first, then under the game's Con
   <comment>RAIN</comment>
 </data>
 <data name="IntroStyle.WeatherStorm" xml:space="preserve">
-  <value>ШТОРМ</value>
+  <value>БУРЯ</value>
   <comment>STORM</comment>
 </data>
 <data name="IntroStyle.WeatherFog" xml:space="preserve">
@@ -9759,6 +9827,14 @@ The file is looked up beside this language file first, then under the game's Con
   <value>СЛИШКОМ ДАЛЕКО ДЛЯ ЭВАКУАЦИИ</value>
   <comment>NOT CLOSE ENOUGH TO BE EXTRACTED</comment>
 </data>
+<data name="RoundHud.SecondExtractionLine" xml:space="preserve">
+  <value>ВТОРАЯ ЭВАКУАЦИЯ ЧЕРЕЗ {MINUTES}:{SECONDS} // БЕГИТЕ К ФАЛЬШФЕЙЕРУ</value>
+  <comment>SECOND EXTRACTION IN {MINUTES}:{SECONDS} // GET TO THE FLARE</comment>
+</data>
+<data name="RoundHud.SecondExtractionHoldLine" xml:space="preserve">
+  <value>ВТОРАЯ ЭВАКУАЦИЯ ЧЕРЕЗ {MINUTES}:{SECONDS} // ОСТАВАЙТЕСЬ ЗДЕСЬ</value>
+  <comment>SECOND EXTRACTION IN {MINUTES}:{SECONDS} // HOLD HERE</comment>
+</data>
 <data name="RoundHud.PhaseLobby" xml:space="preserve">
   <value>ЛОББИ // РАУНД НАЧНЁТСЯ ЧЕРЕЗ</value>
   <comment>LOBBY // ROUND STARTS IN</comment>
@@ -9806,6 +9882,14 @@ The file is looked up beside this language file first, then under the game's Con
 <data name="DeadOverlay.RoamHint" xml:space="preserve">
   <value>ПОКИНЬТЕ ТЕЛО, ЧТОБЫ БРОДИТЬ</value>
   <comment>RELEASE TO ROAM</comment>
+</data>
+<data name="DeadOverlay.BodyRevivableLine" xml:space="preserve">
+  <value>ВАС ЕЩЁ МОЖНО РЕАНИМИРОВАТЬ</value>
+  <comment>YOU CAN STILL BE REVIVED</comment>
+</data>
+<data name="DeadOverlay.BodyFinalLine" xml:space="preserve">
+  <value>ВАС УЖЕ НЕЛЬЗЯ РЕАНИМИРОВАТЬ</value>
+  <comment>YOU CANNOT BE REVIVED</comment>
 </data>
 <data name="DeadOverlay.ReleaseLabel" xml:space="preserve">
   <value>ПОКИНУТЬ ТЕЛО</value>
@@ -10462,6 +10546,10 @@ The file is looked up beside this language file first, then under the game's Con
 <data name="EorScreen.StatTrenchesDug" xml:space="preserve">
   <value>ВЫРЫТО ТРАНШЕЙ</value>
   <comment>TRENCHES DUG</comment>
+</data>
+<data name="EorScreen.StatVehicleRepair" xml:space="preserve">
+  <value>УРОН ТЕХНИКИ: ПОЧИНЕН</value>
+  <comment>VEHICLE DAMAGE REPAIRED</comment>
 </data>
 <data name="EorScreen.StatUnknown" xml:space="preserve">
   <value>~НЕИЗВЕСТНАЯ СТАТИСТИКА</value>
@@ -11472,7 +11560,7 @@ The file is looked up beside this language file first, then under the game's Con
   <comment>MASSIVE</comment>
 </data>
 <data name="Codex.Slot.Uniform" xml:space="preserve">
-  <value>ФОРМА</value>
+  <value>УНИФОРМА</value>
   <comment>UNIFORM</comment>
 </data>
 <data name="Codex.Slot.Suit" xml:space="preserve">
@@ -11500,7 +11588,7 @@ The file is looked up beside this language file first, then under the game's Con
   <comment>MASK</comment>
 </data>
 <data name="Codex.Slot.Ear" xml:space="preserve">
-  <value>НАУШНИК</value>
+  <value>УХО</value>
   <comment>EAR</comment>
 </data>
 <data name="Codex.Slot.Belt" xml:space="preserve">
@@ -11508,7 +11596,7 @@ The file is looked up beside this language file first, then under the game's Con
   <comment>BELT</comment>
 </data>
 <data name="Codex.Slot.Back" xml:space="preserve">
-  <value>РЮКЗАК</value>
+  <value>СПИНА</value>
   <comment>BACK</comment>
 </data>
 <data name="Codex.Slot.Id" xml:space="preserve">
@@ -11824,7 +11912,7 @@ The file is looked up beside this language file first, then under the game's Con
   <comment>SPOOLING</comment>
 </data>
 <data name="VehicleConsole.RotorFast" xml:space="preserve">
-  <value>В НОРМЕ</value>
+  <value>НОРМА</value>
   <comment>NOMINAL</comment>
 </data>
 <data name="VehicleConsole.RotorLine" xml:space="preserve">
@@ -12440,7 +12528,7 @@ The file is looked up beside this language file first, then under the game's Con
   <comment>MENDS THE EYES</comment>
 </data>
 <data name="Codex.Property.Hemostatic" xml:space="preserve">
-  <value>ОСТАНАВЛИВАЕТ КРОВОТЕЧЕНИЕ</value>
+  <value>ОСТАНАВЛИВАЕТ НАРУЖНОЕ КРОВОТЕЧЕНИЕ</value>
   <comment>STOPS EXTERNAL BLEEDING</comment>
 </data>
 <data name="Codex.Property.Bonemending" xml:space="preserve">
@@ -12728,7 +12816,7 @@ The file is looked up beside this language file first, then under the game's Con
   <comment>SELF ONLY</comment>
 </data>
 <data name="Codex.Surgery.SomeoneElse" xml:space="preserve">
-  <value>ДРУГОЙ</value>
+  <value>ДРУГОЙ ЧЕЛОВЕК</value>
   <comment>SOMEONE ELSE</comment>
 </data>
 <data name="Codex.Surgery.Shortcut" xml:space="preserve">
@@ -13051,6 +13139,10 @@ The file is looked up beside this language file first, then under the game's Con
   <value>ПРАВ. СТОПА</value>
   <comment>RIGHT FOOT</comment>
 </data>
+<data name="Codex.Surgery.Eyes" xml:space="preserve">
+  <value>ГЛАЗА</value>
+  <comment>EYES</comment>
+</data>
 <data name="Codex.Surgery.LimbPresent" xml:space="preserve">
   <value>НА МЕСТЕ</value>
   <comment>PRESENT</comment>
@@ -13255,10 +13347,6 @@ The file is looked up beside this language file first, then under the game's Con
   <value>{PERCENT}% — ШАНС ПЕРЕЛОМА КОСТИ</value>
   <comment>{PERCENT} PCT CHANCE TO FRACTURE THE BONE</comment>
 </data>
-<data name="Codex.Galley.MadeBy" xml:space="preserve">
-  <value>ИЗГОТОВЛЕНИЕ</value>
-  <comment>MADE BY</comment>
-</data>
 <data name="Codex.Galley.UsedIn" xml:space="preserve">
   <value>ИСПОЛЬЗУЕТСЯ В</value>
   <comment>USED IN</comment>
@@ -13303,9 +13391,9 @@ The file is looked up beside this language file first, then under the game's Con
   <value>КТО УМЕЕТ ГОТОВИТЬ</value>
   <comment>LEARNED BY</comment>
 </data>
-<data name="Codex.Galley.WholeDishGives" xml:space="preserve">
-  <value>ЦЕЛОЕ БЛЮДО ДАЁТ</value>
-  <comment>THE WHOLE DISH GIVES</comment>
+<data name="Codex.Galley.Meal" xml:space="preserve">
+  <value>ЭФФЕКТ ЕДЫ</value>
+  <comment>MEAL</comment>
 </data>
 <data name="Codex.Galley.EatenRaw" xml:space="preserve">
   <value>ЕСЛИ СЪЕСТЬ СЫРЫМ</value>
@@ -13349,7 +13437,7 @@ The file is looked up beside this language file first, then under the game's Con
 </data>
 <data name="Codex.Galley.KindProcessor" xml:space="preserve">
   <value>ПЕРЕРАБ.</value>
-  <comment>PROCESSOR</comment>
+  <comment>PROCESSED</comment>
 </data>
 <data name="Codex.Galley.KindHand" xml:space="preserve">
   <value>ВРУЧНУЮ</value>
@@ -13369,11 +13457,11 @@ The file is looked up beside this language file first, then under the game's Con
 </data>
 <data name="Codex.Galley.KindReaction" xml:space="preserve">
   <value>РЕАКЦИЯ</value>
-  <comment>REACTION</comment>
+  <comment>REACTED</comment>
 </data>
 <data name="Codex.Galley.KindGibber" xml:space="preserve">
   <value>МЯСОРУБКА</value>
-  <comment>GIBBER</comment>
+  <comment>GIBBED</comment>
 </data>
 <data name="Codex.Galley.Juice" xml:space="preserve">
   <value>ВЫЖАТЬ</value>
@@ -13407,6 +13495,10 @@ The file is looked up beside this language file first, then under the game's Con
   <value>ЕДА НА СТОЛЕ ИЛИ НА ЛЮБОЙ ПОВЕРХНОСТИ</value>
   <comment>FOOD ON A TABLE OR ANY SURFACE</comment>
 </data>
+<data name="Codex.Galley.PressedInHand" xml:space="preserve">
+  <value>ДЕРЖА В АКТИВНОЙ РУКЕ, НАЖМИТЕ {KEY}</value>
+  <comment>HELD IN THE ACTIVE HAND, PRESS {KEY}</comment>
+</data>
 <data name="Codex.Galley.GibberSentence" xml:space="preserve">
   <value>ТЕЛО, КОТОРОЕ НЕЛЬЗЯ ОЖИВИТЬ, ВИДА, КОТОРЫЙ НЕ ЕСТ, БЕЗ ПРИВЯЗАННОГО ПРИЗРАКА, БЕЗ ВЕЩЕЙ, ЗАТЯНУТО И ЗАГРУЖЕНО, ЗАТЕМ ЗАПУСК</value>
   <comment>A DEAD BODY THAT CANNOT BE REVIVED, OF A KIND THAT NEVER EATS, WITH NO GHOST BOUND TO IT, CARRYING NOTHING, PULLED IN AND LOADED, THEN RUN</comment>
@@ -13426,6 +13518,10 @@ The file is looked up beside this language file first, then under the game's Con
 <data name="Codex.Galley.Learned" xml:space="preserve">
   <value>ИЗУЧАЕТСЯ</value>
   <comment>LEARNED</comment>
+</data>
+<data name="Codex.Galley.CannotMake" xml:space="preserve">
+  <value>ВЫ НЕ МОЖЕТЕ ГОТОВИТЬ ПО ЭТОМУ РЕЦЕПТУ</value>
+  <comment>YOU CANNOT MAKE THIS RECIPE</comment>
 </data>
 <data name="Codex.Galley.IntoTheSocketedBeaker" xml:space="preserve">
   <value>В ВСТАВЛЕННУЮ МЕНЗУРКУ</value>
@@ -13543,6 +13639,10 @@ The file is looked up beside this language file first, then under the game's Con
   <value>СО ЗВАНИЯ: {RANK}</value>
   <comment>FROM {RANK}</comment>
 </data>
+<data name="Codex.Galley.NeedsRank" xml:space="preserve">
+  <value>ДЛЯ ЭТОГО РЕЦЕПТА НУЖНО ЗВАНИЕ: {RANK}</value>
+  <comment>YOU NEED TO BE {RANK} TO MAKE THIS RECIPE</comment>
+</data>
 <data name="CoveredHint.Covered" xml:space="preserve">
   <value>нельзя — закрыто: {AREA}</value>
   <comment>cannot use while {AREA} is covered</comment>
@@ -13596,12 +13696,16 @@ The file is looked up beside this language file first, then under the game's Con
   <comment>CARRIERS</comment>
 </data>
 <data name="CrewMonitor.DownCount" xml:space="preserve">
-  <value>РАНЕНЫХ: {COUNT}</value>
+  <value>РАН: {COUNT}</value>
   <comment>{COUNT} DOWN</comment>
 </data>
 <data name="CrewMonitor.DeadCount" xml:space="preserve">
-  <value>ПОГИБШИХ: {COUNT}</value>
+  <value>ПОГ: {COUNT}</value>
   <comment>{COUNT} DEAD</comment>
+</data>
+<data name="CrewMonitor.PermaCount" xml:space="preserve">
+  <value>ПЕРМА: {COUNT}</value>
+  <comment>{COUNT} PERMA</comment>
 </data>
 <data name="CrewMonitor.StateAlive" xml:space="preserve">
   <value>В СТРОЮ</value>
@@ -13616,8 +13720,12 @@ The file is looked up beside this language file first, then under the game's Con
   <comment>DEAD</comment>
 </data>
 <data name="CrewMonitor.StateOffline" xml:space="preserve">
-  <value>ОФЛАЙН</value>
+  <value>НЕ В СЕТИ</value>
   <comment>OFFLINE</comment>
+</data>
+<data name="CrewMonitor.StatePerma" xml:space="preserve">
+  <value>ПЕРМА</value>
+  <comment>PERMA</comment>
 </data>
 <data name="CrewMonitor.NoCarriers" xml:space="preserve">
   <value>НЕТ НОСИТЕЛЕЙ</value>
@@ -13914,6 +14022,14 @@ The file is looked up beside this language file first, then under the game's Con
 <data name="NewPlayer.Flavor" xml:space="preserve">
   <value>Помогите новичкам освоиться.</value>
   <comment>Help new players get started.</comment>
+</data>
+<data name="Crown.RoleSprout.Title" xml:space="preserve">
+  <value>НОВИЧОК В РОЛИ</value>
+  <comment>NEW TO THE ROLE</comment>
+</data>
+<data name="Crown.RoleSprout.Flavor" xml:space="preserve">
+  <value>Помогите освоить эту роль.</value>
+  <comment>Help them learn this role.</comment>
 </data>
 <data name="Crown.Ecg.Title" xml:space="preserve">
   <value>МОЖНО РЕАНИМИРОВАТЬ</value>
@@ -14228,7 +14344,7 @@ The file is looked up beside this language file first, then under the game's Con
   <comment>SHARED ACCOUNT</comment>
 </data>
 <data name="SupplyConsole.LinkingLabel" xml:space="preserve">
-  <value>ПРИВЯЗКА</value>
+  <value>ПОДКЛЮЧЕНИЕ</value>
   <comment>LINKING</comment>
 </data>
 <data name="SupplyConsole.NextDropInLabel" xml:space="preserve">
@@ -14339,6 +14455,14 @@ The file is looked up beside this language file first, then under the game's Con
   <value>НЕ ХВАТАЕТ СРЕДСТВ</value>
   <comment>INSUFFICIENT FUNDS</comment>
 </data>
+<data name="SupplyConsole.RestrictedLabel" xml:space="preserve">
+  <value>ЗАКАЗЫ ОГРАНИЧЕНЫ</value>
+  <comment>ORDERS RESTRICTED</comment>
+</data>
+<data name="SupplyConsole.NeedsAccessLine" xml:space="preserve">
+  <value>НУЖЕН ДОСТУП: {ACCESS}</value>
+  <comment>NEEDS {ACCESS} ACCESS</comment>
+</data>
 <data name="SupplyConsole.ShortByPrefix" xml:space="preserve">
   <value>НЕ ХВАТАЕТ </value>
   <comment>SHORT BY </comment>
@@ -14406,6 +14530,10 @@ The file is looked up beside this language file first, then under the game's Con
 <data name="SupplyConsole.RefusedUnavailable" xml:space="preserve">
   <value>ОТКАЗ: КОНСОЛЬ НЕДОСТУПНА. ОЧЕРЕДЬ СОХРАНЕНА</value>
   <comment>REFUSED: CONSOLE UNAVAILABLE. QUEUE KEPT</comment>
+</data>
+<data name="SupplyConsole.RefusedRestricted" xml:space="preserve">
+  <value>ОТКАЗ: ЗАКУПКИ ОГРАНИЧЕНЫ. ОЧЕРЕДЬ СОХРАНЕНА</value>
+  <comment>REFUSED: PURCHASING RESTRICTED. QUEUE KEPT</comment>
 </data>
 <data name="SupplyConsole.RefusedRejected" xml:space="preserve">
   <value>ОТКАЗ: ЗАКАЗ ОТКЛОНЁН. ОЧЕРЕДЬ СОХРАНЕНА</value>
@@ -14860,7 +14988,7 @@ The file is looked up beside this language file first, then under the game's Con
   <comment>FRAGMENTS</comment>
 </data>
 <data name="Codex.Building.InsideConcussion" xml:space="preserve">
-  <value>КОНТУЗИЯ</value>
+  <value>СОТРЯСЕНИЕ</value>
   <comment>CONCUSSION</comment>
 </data>
 <data name="Codex.Building.InsideSuppression" xml:space="preserve">
@@ -17911,6 +18039,38 @@ The file is looked up beside this language file first, then under the game's Con
   <value>тест. широкая постройка</value>
   <comment>test wide structure</comment>
 </data>
+<data name="Def.Test.ZoneIcon.Hatched.DisplayName" xml:space="preserve">
+  <value>тест. метка зоны со штриховкой</value>
+  <comment>test hatched zone mark</comment>
+</data>
+<data name="Def.Test.ZoneIcon.Plain.DisplayName" xml:space="preserve">
+  <value>тест. метка зоны без штриховки</value>
+  <comment>test plain zone mark</comment>
+</data>
+<data name="Def.Test.SupplyLanding.Mark.DisplayName" xml:space="preserve">
+  <value>тест. метка посадки снабжения</value>
+  <comment>test supply landing mark</comment>
+</data>
+<data name="Def.Test.SupplyLanding.Area.DisplayName" xml:space="preserve">
+  <value>тест. зона посадки снабжения</value>
+  <comment>test supply landing area</comment>
+</data>
+<data name="Def.Test.SupplyLanding.Console.Off.DisplayName" xml:space="preserve">
+  <value>тест. консоль посадки снабжения</value>
+  <comment>test supply landing console</comment>
+</data>
+<data name="Def.Test.SupplyLanding.Console.Off.Verb.Toggle" xml:space="preserve">
+  <value>включить</value>
+  <comment>turn on</comment>
+</data>
+<data name="Def.Test.SupplyLanding.Console.DisplayName" xml:space="preserve">
+  <value>тест. консоль посадки снабжения</value>
+  <comment>test supply landing console</comment>
+</data>
+<data name="Def.Test.SupplyLanding.Console.Verb.Toggle" xml:space="preserve">
+  <value>выключить</value>
+  <comment>turn off</comment>
+</data>
 <data name="Def.TestGunRifle.Supply.DisplayName" xml:space="preserve">
   <value>тест. винтовка снабжения</value>
   <comment>test supply rifle</comment>
@@ -18130,6 +18290,22 @@ The file is looked up beside this language file first, then under the game's Con
 <data name="Def.Test.CookFood.Stack.DisplayName" xml:space="preserve">
   <value>тестовая стопка</value>
   <comment>test stack</comment>
+</data>
+<data name="Def.Test.BuildMark.Trench.DisplayName" xml:space="preserve">
+  <value>тест. разметка стройки: траншея</value>
+  <comment>test trench build mark</comment>
+</data>
+<data name="Def.Test.BuildMark.Job.DisplayName" xml:space="preserve">
+  <value>тест. разметка стройки: работа</value>
+  <comment>test job build mark</comment>
+</data>
+<data name="Def.Test.BuildMark.Bare.DisplayName" xml:space="preserve">
+  <value>тест. разметка стройки: пустая</value>
+  <comment>test bare build mark</comment>
+</data>
+<data name="Def.Test.BuildMark.Chalk.DisplayName" xml:space="preserve">
+  <value>тест. мел для разметки стройки</value>
+  <comment>test build mark chalk</comment>
 </data>
 <data name="Def.Character.Human.DisplayName" xml:space="preserve">
   <value>человек</value>
@@ -30923,33 +31099,17 @@ The file is looked up beside this language file first, then under the game's Con
   <value>Мясорубка</value>
   <comment>Gibber</comment>
 </data>
-<data name="Def.Obj.Structure.Machinery.Gibber.Verb.Toggle" xml:space="preserve">
-  <value>выключить</value>
-  <comment>turn off</comment>
-</data>
 <data name="Def.Obj.Structure.Machinery.Gibber.Off.DisplayName" xml:space="preserve">
   <value>Мясорубка</value>
   <comment>Gibber</comment>
-</data>
-<data name="Def.Obj.Structure.Machinery.Gibber.Off.Verb.Toggle" xml:space="preserve">
-  <value>включить</value>
-  <comment>turn on</comment>
 </data>
 <data name="Def.Obj.Structure.Machinery.Gibber.Loaded.DisplayName" xml:space="preserve">
   <value>Мясорубка</value>
   <comment>Gibber</comment>
 </data>
-<data name="Def.Obj.Structure.Machinery.Gibber.Loaded.Verb.Toggle" xml:space="preserve">
-  <value>выключить</value>
-  <comment>turn off</comment>
-</data>
 <data name="Def.Obj.Structure.Machinery.Gibber.Loaded.Off.DisplayName" xml:space="preserve">
   <value>Мясорубка</value>
   <comment>Gibber</comment>
-</data>
-<data name="Def.Obj.Structure.Machinery.Gibber.Loaded.Off.Verb.Toggle" xml:space="preserve">
-  <value>включить</value>
-  <comment>turn on</comment>
 </data>
 <data name="Def.Obj.Structure.Machinery.Holosign.Surgery.DisplayName" xml:space="preserve">
   <value>голознак хирургии</value>
@@ -81867,6 +82027,46 @@ The file is looked up beside this language file first, then under the game's Con
   <value>подобрать</value>
   <comment>pick up</comment>
 </data>
+<data name="Def.Obj.Item.Device.EngineeringBeacon.DisplayName" xml:space="preserve">
+  <value>маяк инженеров</value>
+  <comment>Engineering beacon</comment>
+</data>
+<data name="Def.Obj.Item.Device.EngineeringBeacon.Verb.PickUp" xml:space="preserve">
+  <value>подобрать</value>
+  <comment>pick up</comment>
+</data>
+<data name="Def.Obj.Item.Device.EngineeringBeacon.Verb.Toggle" xml:space="preserve">
+  <value>активировать</value>
+  <comment>activate</comment>
+</data>
+<data name="Def.Obj.Item.Device.EngineeringBeacon.On.DisplayName" xml:space="preserve">
+  <value>маяк инженеров</value>
+  <comment>Engineering beacon</comment>
+</data>
+<data name="Def.Obj.Item.Device.EngineeringBeacon.On.Verb.PickUp" xml:space="preserve">
+  <value>подобрать</value>
+  <comment>pick up</comment>
+</data>
+<data name="Def.Obj.Item.Device.MedicalBeacon.DisplayName" xml:space="preserve">
+  <value>маяк медиков</value>
+  <comment>Medical beacon</comment>
+</data>
+<data name="Def.Obj.Item.Device.MedicalBeacon.Verb.PickUp" xml:space="preserve">
+  <value>подобрать</value>
+  <comment>pick up</comment>
+</data>
+<data name="Def.Obj.Item.Device.MedicalBeacon.Verb.Toggle" xml:space="preserve">
+  <value>активировать</value>
+  <comment>activate</comment>
+</data>
+<data name="Def.Obj.Item.Device.MedicalBeacon.On.DisplayName" xml:space="preserve">
+  <value>маяк медиков</value>
+  <comment>Medical beacon</comment>
+</data>
+<data name="Def.Obj.Item.Device.MedicalBeacon.On.Verb.PickUp" xml:space="preserve">
+  <value>подобрать</value>
+  <comment>pick up</comment>
+</data>
 <data name="Def.Obj.Item.SentryKit.Tripod.DisplayName" xml:space="preserve">
   <value>комплект треноги турели</value>
   <comment>sentry tripod kit</comment>
@@ -81990,6 +82190,10 @@ The file is looked up beside this language file first, then under the game's Con
 <data name="Def.Obj.Structure.Landmine.DisplayName" xml:space="preserve">
   <value>мина</value>
   <comment>land mine</comment>
+</data>
+<data name="Def.Obj.Structure.Landmine.Deployed.DisplayName" xml:space="preserve">
+  <value>невзведённая мина</value>
+  <comment>unarmed land mine</comment>
 </data>
 <data name="Def.Obj.Item.M2Kit.Tripod.DisplayName" xml:space="preserve">
   <value>оружейная тренога</value>
@@ -83871,6 +84075,10 @@ The file is looked up beside this language file first, then under the game's Con
   <value>переместить</value>
   <comment>move to</comment>
 </data>
+<data name="Def.Obj.Effect.FultonDeparture.East.DisplayName" xml:space="preserve">
+  <value>солдат ВНА</value>
+  <comment>PAVN soldier</comment>
+</data>
 <data name="Def.Obj.Structure.Parachute.Ground.DisplayName" xml:space="preserve">
   <value>парашют</value>
   <comment>parachute</comment>
@@ -84355,6 +84563,18 @@ The file is looked up beside this language file first, then under the game's Con
   <value>лопаты</value>
   <comment>shovels</comment>
 </data>
+<data name="Def.Obj.Item.Tool.Shovel.Etool.East.DisplayName" xml:space="preserve">
+  <value>саперная лопатка ВНА</value>
+  <comment>PAVN entrenching tool</comment>
+</data>
+<data name="Def.Obj.Item.Tool.Shovel.Etool.East.Verb.PickUp" xml:space="preserve">
+  <value>подобрать</value>
+  <comment>pick up</comment>
+</data>
+<data name="Def.Obj.Item.Tool.Shovel.Etool.East.Family" xml:space="preserve">
+  <value>лопаты</value>
+  <comment>shovels</comment>
+</data>
 <data name="Def.Obj.Structure.Largecrate.Tent.Cmd.Descending.DisplayName" xml:space="preserve">
   <value>ящик с командной палаткой</value>
   <comment>command tent crate</comment>
@@ -84634,6 +84854,10 @@ The file is looked up beside this language file first, then under the game's Con
 <data name="Def.Obj.Structure.Closet.Crate.Field.Materials.Fortification.Descending.DisplayName" xml:space="preserve">
   <value>ящик материалов для укреплений</value>
   <comment>fortification crate</comment>
+</data>
+<data name="Def.Obj.Structure.Closet.Crate.Field.Materials.Excavation.Descending.DisplayName" xml:space="preserve">
+  <value>ящик для земляных работ</value>
+  <comment>excavation crate</comment>
 </data>
 <data name="Def.Obj.Structure.Closet.Crate.Field.Weapons.Shotguns.Descending.DisplayName" xml:space="preserve">
   <value>ящик дробовиков</value>
@@ -85743,6 +85967,14 @@ The file is looked up beside this language file first, then under the game's Con
   <value>подобрать</value>
   <comment>pick up</comment>
 </data>
+<data name="Def.Obj.Item.Clothing.Mask.Pavn.Scarf.DisplayName" xml:space="preserve">
+  <value>тактический шарф ВНА</value>
+  <comment>PAVN tactical scarf</comment>
+</data>
+<data name="Def.Obj.Item.Clothing.Mask.Pavn.Scarf.Verb.PickUp" xml:space="preserve">
+  <value>подобрать</value>
+  <comment>pick up</comment>
+</data>
 <data name="Def.Obj.Item.Clothing.Suit.Pavn.Commando.DisplayName" xml:space="preserve">
   <value>броня коммандос ВНА</value>
   <comment>PAVN commando armor</comment>
@@ -85907,9 +86139,37 @@ The file is looked up beside this language file first, then under the game's Con
   <value>ОБЪЯВЛЕНИЕ</value>
   <comment>ANNOUNCE</comment>
 </data>
+<data name="CommandTablet.Tab.Settings" xml:space="preserve">
+  <value>НАСТРОЙКИ</value>
+  <comment>SETTINGS</comment>
+</data>
 <data name="CommandTablet.Announce.Title" xml:space="preserve">
   <value>ОБЪЯВЛЕНИЕ КОМАНДОВАНИЯ</value>
   <comment>COMMAND ANNOUNCEMENT</comment>
+</data>
+<data name="Def.Obj.Item.Device.Pda.ChiefEngineer.DisplayName" xml:space="preserve">
+  <value>КПК главного инженера</value>
+  <comment>Chief Engineer's PDA</comment>
+</data>
+<data name="Def.Obj.Item.Device.Pda.ChiefEngineer.Verb.PickUp" xml:space="preserve">
+  <value>подобрать</value>
+  <comment>pick up</comment>
+</data>
+<data name="StaffPda.Engineering.Title" xml:space="preserve">
+  <value>ОБЪЯВЛЕНИЕ ИНЖЕНЕРОВ</value>
+  <comment>ENGINEERING ANNOUNCEMENT</comment>
+</data>
+<data name="Def.Obj.Item.Device.Pda.Quartermaster.DisplayName" xml:space="preserve">
+  <value>КПК квартирмейстера</value>
+  <comment>Quartermaster's PDA</comment>
+</data>
+<data name="Def.Obj.Item.Device.Pda.Quartermaster.Verb.PickUp" xml:space="preserve">
+  <value>подобрать</value>
+  <comment>pick up</comment>
+</data>
+<data name="StaffPda.Supply.Title" xml:space="preserve">
+  <value>ОБЪЯВЛЕНИЕ СНАБЖЕНИЯ</value>
+  <comment>SUPPLY ANNOUNCEMENT</comment>
 </data>
 <data name="Def.Obj.Item.Card.Id.Dogtag.Rifleman.DisplayName" xml:space="preserve">
   <value>жетоны стрелка</value>
@@ -86139,14 +86399,6 @@ The file is looked up beside this language file first, then under the game's Con
   <value>подобрать</value>
   <comment>pick up</comment>
 </data>
-<data name="Def.Obj.Item.ReagentContainer.Food.Snacks.Groundmeat.DisplayName" xml:space="preserve">
-  <value>фарш</value>
-  <comment>ground meat</comment>
-</data>
-<data name="Def.Obj.Item.ReagentContainer.Food.Snacks.Groundmeat.Verb.PickUp" xml:space="preserve">
-  <value>подобрать</value>
-  <comment>pick up</comment>
-</data>
 <data name="Def.Obj.Item.ReagentContainer.Food.Snacks.Rawmeatball.DisplayName" xml:space="preserve">
   <value>сырая фрикаделька</value>
   <comment>raw meatball</comment>
@@ -86187,11 +86439,27 @@ The file is looked up beside this language file first, then under the game's Con
   <value>подобрать</value>
   <comment>pick up</comment>
 </data>
+<data name="Def.Obj.Item.ReagentContainer.Food.Snacks.Pepperonipizzaslice.DisplayName" xml:space="preserve">
+  <value>кусок пиццы пепперони</value>
+  <comment>pepperoni pizza slice</comment>
+</data>
+<data name="Def.Obj.Item.ReagentContainer.Food.Snacks.Pepperonipizzaslice.Verb.PickUp" xml:space="preserve">
+  <value>подобрать</value>
+  <comment>pick up</comment>
+</data>
 <data name="Def.Obj.Item.ReagentContainer.Food.Snacks.Garlicbread.DisplayName" xml:space="preserve">
   <value>чесночный хлеб</value>
   <comment>garlic bread</comment>
 </data>
 <data name="Def.Obj.Item.ReagentContainer.Food.Snacks.Garlicbread.Verb.PickUp" xml:space="preserve">
+  <value>подобрать</value>
+  <comment>pick up</comment>
+</data>
+<data name="Def.Obj.Item.ReagentContainer.Food.Snacks.Garlicbreadslice.DisplayName" xml:space="preserve">
+  <value>ломтик чесночного хлеба</value>
+  <comment>garlic bread slice</comment>
+</data>
+<data name="Def.Obj.Item.ReagentContainer.Food.Snacks.Garlicbreadslice.Verb.PickUp" xml:space="preserve">
   <value>подобрать</value>
   <comment>pick up</comment>
 </data>
@@ -86283,6 +86551,14 @@ The file is looked up beside this language file first, then under the game's Con
   <value>подобрать</value>
   <comment>pick up</comment>
 </data>
+<data name="Def.Obj.Item.ReagentContainer.Food.Condiment.Cocoa.DisplayName" xml:space="preserve">
+  <value>какао-порошок</value>
+  <comment>cocoa powder</comment>
+</data>
+<data name="Def.Obj.Item.ReagentContainer.Food.Condiment.Cocoa.Verb.PickUp" xml:space="preserve">
+  <value>подобрать</value>
+  <comment>pick up</comment>
+</data>
 <data name="Def.Obj.Item.Card.Id.Galley.Chef.DisplayName" xml:space="preserve">
   <value>ID шеф-повара</value>
   <comment>Chef ID</comment>
@@ -86290,6 +86566,258 @@ The file is looked up beside this language file first, then under the game's Con
 <data name="Def.Obj.Item.Card.Id.Galley.Chef.Verb.PickUp" xml:space="preserve">
   <value>подобрать</value>
   <comment>pick up</comment>
+</data>
+<data name="Def.Obj.Structure.Machinery.ChemDispenser.Soda.Field.DisplayName" xml:space="preserve">
+  <value>раздатчик газировки</value>
+  <comment>soda fountain</comment>
+</data>
+<data name="Def.Obj.Structure.Machinery.ChemDispenser.Soda.Field.Verb.Toggle" xml:space="preserve">
+  <value>выключить</value>
+  <comment>turn off</comment>
+</data>
+<data name="Def.Obj.Structure.Machinery.ChemDispenser.Soda.Field.Off.DisplayName" xml:space="preserve">
+  <value>раздатчик газировки</value>
+  <comment>soda fountain</comment>
+</data>
+<data name="Def.Obj.Structure.Machinery.ChemDispenser.Soda.Field.Off.Verb.Toggle" xml:space="preserve">
+  <value>включить</value>
+  <comment>turn on</comment>
+</data>
+<data name="Def.Obj.Structure.Machinery.ChemDispenser.Soda.Beer.Field.DisplayName" xml:space="preserve">
+  <value>раздатчик напитков</value>
+  <comment>booze dispenser</comment>
+</data>
+<data name="Def.Obj.Structure.Machinery.ChemDispenser.Soda.Beer.Field.Verb.Toggle" xml:space="preserve">
+  <value>выключить</value>
+  <comment>turn off</comment>
+</data>
+<data name="Def.Obj.Structure.Machinery.ChemDispenser.Soda.Beer.Field.Off.DisplayName" xml:space="preserve">
+  <value>раздатчик напитков</value>
+  <comment>booze dispenser</comment>
+</data>
+<data name="Def.Obj.Structure.Machinery.ChemDispenser.Soda.Beer.Field.Off.Verb.Toggle" xml:space="preserve">
+  <value>включить</value>
+  <comment>turn on</comment>
+</data>
+<data name="Def.Obj.Structure.Largecrate.Machine.SodaFountain.Descending.DisplayName" xml:space="preserve">
+  <value>ящик с раздатчиком газировки</value>
+  <comment>soda fountain crate</comment>
+</data>
+<data name="Def.Obj.Structure.Largecrate.Machine.SodaFountain.DisplayName" xml:space="preserve">
+  <value>ящик с раздатчиком газировки</value>
+  <comment>soda fountain crate</comment>
+</data>
+<data name="Def.Obj.Structure.Largecrate.Machine.BoozeDispenser.Descending.DisplayName" xml:space="preserve">
+  <value>ящик с раздатчиком напитков</value>
+  <comment>booze dispenser crate</comment>
+</data>
+<data name="Def.Obj.Structure.Largecrate.Machine.BoozeDispenser.DisplayName" xml:space="preserve">
+  <value>ящик с раздатчиком напитков</value>
+  <comment>booze dispenser crate</comment>
+</data>
+<data name="Def.Obj.Item.Stack.PaperBags.DisplayName" xml:space="preserve">
+  <value>бумажные пакеты</value>
+  <comment>paper bags</comment>
+</data>
+<data name="Def.Obj.Item.Stack.PaperBags.Verb.PickUp" xml:space="preserve">
+  <value>подобрать</value>
+  <comment>pick up</comment>
+</data>
+<data name="Def.Obj.Item.Stack.PaperBags.Full.DisplayName" xml:space="preserve">
+  <value>бумажные пакеты</value>
+  <comment>paper bags</comment>
+</data>
+<data name="Def.Obj.Item.Stack.PaperBags.Full.Verb.PickUp" xml:space="preserve">
+  <value>подобрать</value>
+  <comment>pick up</comment>
+</data>
+<data name="Def.Obj.Item.Storage.PaperBag.DisplayName" xml:space="preserve">
+  <value>бумажный пакет</value>
+  <comment>paper bag</comment>
+</data>
+<data name="Def.Obj.Item.Storage.PaperBag.Verb.PickUp" xml:space="preserve">
+  <value>подобрать</value>
+  <comment>pick up</comment>
+</data>
+<data name="Def.Obj.Item.Storage.PaperBag.Open.DisplayName" xml:space="preserve">
+  <value>бумажный пакет</value>
+  <comment>paper bag</comment>
+</data>
+<data name="Def.Obj.Item.Storage.PaperBag.Open.Verb.PickUp" xml:space="preserve">
+  <value>подобрать</value>
+  <comment>pick up</comment>
+</data>
+<data name="Def.Obj.Item.Storage.PaperBag.Opened.DisplayName" xml:space="preserve">
+  <value>вскрытый бумажный пакет</value>
+  <comment>opened paper bag</comment>
+</data>
+<data name="Def.Obj.Item.Storage.PaperBag.Opened.Verb.PickUp" xml:space="preserve">
+  <value>подобрать</value>
+  <comment>pick up</comment>
+</data>
+<data name="Def.Obj.Item.Storage.PaperBag.Opened.Open.DisplayName" xml:space="preserve">
+  <value>вскрытый бумажный пакет</value>
+  <comment>opened paper bag</comment>
+</data>
+<data name="Def.Obj.Item.Storage.PaperBag.Opened.Open.Verb.PickUp" xml:space="preserve">
+  <value>подобрать</value>
+  <comment>pick up</comment>
+</data>
+<data name="Def.Obj.Item.Trash.PaperBag.DisplayName" xml:space="preserve">
+  <value>смятый бумажный пакет</value>
+  <comment>crumpled paper bag</comment>
+</data>
+<data name="Def.Obj.Item.Trash.PaperBag.Verb.PickUp" xml:space="preserve">
+  <value>подобрать</value>
+  <comment>pick up</comment>
+</data>
+<data name="Def.Obj.Structure.Closet.Crate.Field.Supply.PaperBags.Descending.DisplayName" xml:space="preserve">
+  <value>ящик бумажных пакетов</value>
+  <comment>paper bag crate</comment>
+</data>
+<data name="Def.Obj.Structure.Machinery.Dishwasher.DisplayName" xml:space="preserve">
+  <value>посудомойка</value>
+  <comment>dishwasher</comment>
+</data>
+<data name="Def.Obj.Structure.Machinery.Dishwasher.Verb.Toggle" xml:space="preserve">
+  <value>выключить</value>
+  <comment>turn off</comment>
+</data>
+<data name="Def.Obj.Structure.Machinery.Dishwasher.Off.DisplayName" xml:space="preserve">
+  <value>посудомойка</value>
+  <comment>dishwasher</comment>
+</data>
+<data name="Def.Obj.Structure.Machinery.Dishwasher.Off.Verb.Toggle" xml:space="preserve">
+  <value>включить</value>
+  <comment>turn on</comment>
+</data>
+<data name="Def.Obj.Structure.Machinery.Dishwasher.Open.DisplayName" xml:space="preserve">
+  <value>посудомойка</value>
+  <comment>dishwasher</comment>
+</data>
+<data name="Def.Obj.Structure.Machinery.Dishwasher.Open.Verb.Toggle" xml:space="preserve">
+  <value>выключить</value>
+  <comment>turn off</comment>
+</data>
+<data name="Def.Obj.Structure.Machinery.Dishwasher.Off.Open.DisplayName" xml:space="preserve">
+  <value>посудомойка</value>
+  <comment>dishwasher</comment>
+</data>
+<data name="Def.Obj.Structure.Machinery.Dishwasher.Off.Open.Verb.Toggle" xml:space="preserve">
+  <value>включить</value>
+  <comment>turn on</comment>
+</data>
+<data name="Def.Obj.Structure.Largecrate.Machine.Dishwasher.Descending.DisplayName" xml:space="preserve">
+  <value>ящик с посудомойкой</value>
+  <comment>dishwasher crate</comment>
+</data>
+<data name="Def.Obj.Structure.Largecrate.Machine.Dishwasher.DisplayName" xml:space="preserve">
+  <value>ящик с посудомойкой</value>
+  <comment>dishwasher crate</comment>
+</data>
+<data name="Def.Obj.Structure.BunkerLarge.Footing.DisplayName" xml:space="preserve">
+  <value>фундамент большого бункера</value>
+  <comment>large bunker footing</comment>
+</data>
+<data name="Def.Obj.Structure.BunkerLarge.HalfWalls.DisplayName" xml:space="preserve">
+  <value>большой бункер: стены до половины</value>
+  <comment>large bunker half walls</comment>
+</data>
+<data name="Def.Obj.Structure.BunkerLarge.Walls.DisplayName" xml:space="preserve">
+  <value>большой бункер: стены</value>
+  <comment>large bunker walls</comment>
+</data>
+<data name="Def.Obj.Structure.BunkerLarge.Roofed.DisplayName" xml:space="preserve">
+  <value>плита перекрытия большого бункера</value>
+  <comment>large bunker roof slab</comment>
+</data>
+<data name="Def.Obj.Structure.BunkerLarge.DisplayName" xml:space="preserve">
+  <value>большой укреплённый бункер</value>
+  <comment>large hardened bunker</comment>
+</data>
+<data name="Def.Obj.Structure.BunkerLarge.Wreck.DisplayName" xml:space="preserve">
+  <value>руины большого бункера</value>
+  <comment>large bunker wreck</comment>
+</data>
+<data name="Def.Obj.Item.MarkingChalk.DisplayName" xml:space="preserve">
+  <value>разметочный мел</value>
+  <comment>marking chalk</comment>
+</data>
+<data name="Def.Obj.Item.MarkingChalk.Verb.PickUp" xml:space="preserve">
+  <value>подобрать</value>
+  <comment>pick up</comment>
+</data>
+<data name="Def.Obj.Structure.SupplyZoneMark.DisplayName" xml:space="preserve">
+  <value>разметка зоны снабжения</value>
+  <comment>supply zone marking</comment>
+</data>
+<data name="Def.Obj.Structure.Closet.Crate.Field.Supply.MarkingChalk.Descending.DisplayName" xml:space="preserve">
+  <value>ящик разметочного мела</value>
+  <comment>marking chalk crate</comment>
+</data>
+<data name="Def.Obj.Structure.Machinery.ChemDispenser.Field.DisplayName" xml:space="preserve">
+  <value>химический раздатчик</value>
+  <comment>chemical dispenser</comment>
+</data>
+<data name="Def.Obj.Structure.Machinery.ChemDispenser.Field.Verb.Toggle" xml:space="preserve">
+  <value>выключить</value>
+  <comment>turn off</comment>
+</data>
+<data name="Def.Obj.Structure.Machinery.ChemDispenser.Field.Off.DisplayName" xml:space="preserve">
+  <value>химический раздатчик</value>
+  <comment>chemical dispenser</comment>
+</data>
+<data name="Def.Obj.Structure.Machinery.ChemDispenser.Field.Off.Verb.Toggle" xml:space="preserve">
+  <value>включить</value>
+  <comment>turn on</comment>
+</data>
+<data name="Def.Obj.Structure.ReagentDispensers.Tank.NutrientPlasma.DisplayName" xml:space="preserve">
+  <value>бак питательной плазмы</value>
+  <comment>nutrient plasma tank</comment>
+</data>
+<data name="Def.Obj.Structure.Largecrate.Machine.NutrientPlasmaTank.Descending.DisplayName" xml:space="preserve">
+  <value>ящик с баком питательной плазмы</value>
+  <comment>nutrient plasma tank crate</comment>
+</data>
+<data name="Def.Obj.Structure.Largecrate.Machine.NutrientPlasmaTank.DisplayName" xml:space="preserve">
+  <value>ящик с баком питательной плазмы</value>
+  <comment>nutrient plasma tank crate</comment>
+</data>
+<data name="Def.Obj.Structure.ChalkMark.Trench.DisplayName" xml:space="preserve">
+  <value>разметка траншеи</value>
+  <comment>trench marking</comment>
+</data>
+<data name="Def.Obj.Structure.ChalkMark.Wall.DisplayName" xml:space="preserve">
+  <value>разметка стены</value>
+  <comment>wall marking</comment>
+</data>
+<data name="Def.Obj.Structure.ChalkMark.Power.DisplayName" xml:space="preserve">
+  <value>разметка питания</value>
+  <comment>power marking</comment>
+</data>
+<data name="Def.Obj.Structure.ChalkMark.Water.DisplayName" xml:space="preserve">
+  <value>разметка воды</value>
+  <comment>water marking</comment>
+</data>
+<data name="Def.Obj.Structure.ChalkMark.Fuel.DisplayName" xml:space="preserve">
+  <value>разметка топлива</value>
+  <comment>fuel marking</comment>
+</data>
+<data name="Def.Obj.Structure.ChalkMark.Ammo.DisplayName" xml:space="preserve">
+  <value>разметка боеприпасов</value>
+  <comment>ammo marking</comment>
+</data>
+<data name="Def.Obj.Structure.ChalkMark.Food.DisplayName" xml:space="preserve">
+  <value>разметка еды</value>
+  <comment>food marking</comment>
+</data>
+<data name="Def.Obj.Structure.ChalkMark.Wire.DisplayName" xml:space="preserve">
+  <value>разметка заграждения</value>
+  <comment>wire marking</comment>
+</data>
+<data name="Def.Obj.Structure.ChalkMark.Mines.DisplayName" xml:space="preserve">
+  <value>разметка минного поля</value>
+  <comment>minefield marking</comment>
 </data>
 <data name="StackFamily.TestPlank" xml:space="preserve">
   <value>тестовые доски</value>
@@ -86322,6 +86850,10 @@ The file is looked up beside this language file first, then under the game's Con
 <data name="StackFamily.test trench bags filled" xml:space="preserve">
   <value>тест. полные мешки траншеи</value>
   <comment>test trench bags filled</comment>
+</data>
+<data name="StackFamily.test build mark chalk" xml:space="preserve">
+  <value>тест. мел для разметки стройки</value>
+  <comment>test build mark chalk</comment>
 </data>
 <data name="StackFamily.cuppa joes lidded cups" xml:space="preserve">
   <value>стаканчики с крышкой</value>
@@ -86522,6 +87054,14 @@ The file is looked up beside this language file first, then under the game's Con
 <data name="StackFamily.concrete mix" xml:space="preserve">
   <value>бетонная смесь</value>
   <comment>concrete mix</comment>
+</data>
+<data name="StackFamily.paper bags" xml:space="preserve">
+  <value>бумажные пакеты</value>
+  <comment>paper bags</comment>
+</data>
+<data name="StackFamily.marking chalk" xml:space="preserve">
+  <value>разметочный мел</value>
+  <comment>marking chalk</comment>
 </data>
 <data name="CookHeat.Low" xml:space="preserve">
   <value>слабый</value>
@@ -86796,7 +87336,7 @@ The file is looked up beside this language file first, then under the game's Con
   <comment>most tiles cleaned</comment>
 </data>
 <data name="Honor.LastStand.Name" xml:space="preserve">
-  <value>ПОСЛЕДНИЙ РУБЕЖ</value>
+  <value>ПОСЛЕДНИЙ БОЙ</value>
   <comment>LAST STAND</comment>
 </data>
 <data name="Honor.LastStand.Flavor" xml:space="preserve">
@@ -87010,6 +87550,14 @@ The file is looked up beside this language file first, then under the game's Con
 <data name="Honor.Sapper.Flavor" xml:space="preserve">
   <value>больше всего вырытых траншей, не меньше десяти</value>
   <comment>most trenches dug, ten at the least</comment>
+</data>
+<data name="Honor.CrewChief.Name" xml:space="preserve">
+  <value>ГЛАВНЫЙ МЕХАНИК</value>
+  <comment>CREW CHIEF</comment>
+</data>
+<data name="Honor.CrewChief.Flavor" xml:space="preserve">
+  <value>больше всего починенного урона техники</value>
+  <comment>most vehicle damage repaired</comment>
 </data>
 <data name="Trait.Veteran.Name" xml:space="preserve">
   <value>Ветеран</value>
@@ -87360,8 +87908,8 @@ The file is looked up beside this language file first, then under the game's Con
   <comment>Cargo Hand</comment>
 </data>
 <data name="Trait.CargoHand.Flavor" xml:space="preserve">
-  <value>На счету больше вскрытых ящиков, чем у кого-либо на базе. Лом входит с первого раза.</value>
-  <comment>Has pried the lid off more crates than anyone on the base. The crowbar goes in once.</comment>
+  <value>На счету больше вскрытых ящиков, чем у кого-либо на базе. Лом входит с первого раза, а груз, который тащат за собой, замедляет меньше.</value>
+  <comment>Has pried the lid off more crates than anyone on the base. The crowbar goes in once, and a load in tow slows them less.</comment>
 </data>
 <data name="Trait.LineCook.Name" xml:space="preserve">
   <value>Линейный повар</value>
@@ -87383,6 +87931,18 @@ The file is looked up beside this language file first, then under the game's Con
   <value>снабжение</value>
   <comment>cargo</comment>
 </data>
+<data name="Access.SupplyCommand.Name" xml:space="preserve">
+  <value>руководство снабжения</value>
+  <comment>supply command</comment>
+</data>
+<data name="CommandSetting.CargoTechnicianOrders.Name" xml:space="preserve">
+  <value>ЗАКУПКИ ТЕХНИКОВ СНАБЖЕНИЯ</value>
+  <comment>CARGO TECHNICIAN PURCHASING</comment>
+</data>
+<data name="CommandSetting.CargoTechnicianOrders.Description" xml:space="preserve">
+  <value>С ID техника снабжения можно делать заказы в консоли снабжения. Если выключено, заказывать можно только с ID квартирмейстера или командира.</value>
+  <comment>Cargo Technician IDs can place orders at the supply console. When off, only a Quartermaster or Commander ID can.</comment>
+</data>
 <data name="EmoteCategory.Contact" xml:space="preserve">
   <value>контакт</value>
   <comment>contact</comment>
@@ -87402,6 +87962,10 @@ The file is looked up beside this language file first, then under the game's Con
 <data name="EmoteCategory.Replies" xml:space="preserve">
   <value>ответы</value>
   <comment>replies</comment>
+</data>
+<data name="EmoteCategory.Greetings" xml:space="preserve">
+  <value>приветствия</value>
+  <comment>greetings</comment>
 </data>
 <data name="EmoteCategory.Gestures" xml:space="preserve">
   <value>жесты</value>
@@ -88639,6 +89203,98 @@ The file is looked up beside this language file first, then under the game's Con
   <value>ВОТ ЭТО Я ПОНИМАЮ!</value>
   <comment>THAT'S WHAT I'M TALKING ABOUT!</comment>
 </data>
+<data name="EmoteName.Getin" xml:space="preserve">
+  <value>залезай</value>
+  <comment>get in</comment>
+</data>
+<data name="Emote.GetIn.GetIn" xml:space="preserve">
+  <value>ЗАЛЕЗАЙ!</value>
+  <comment>GET IN!</comment>
+</data>
+<data name="Emote.GetIn.MountUp" xml:space="preserve">
+  <value>ПО МАШИНАМ!</value>
+  <comment>MOUNT UP!</comment>
+</data>
+<data name="EmoteName.Contactnorth" xml:space="preserve">
+  <value>контакт с севера</value>
+  <comment>contact north</comment>
+</data>
+<data name="Emote.ContactNorth" xml:space="preserve">
+  <value>КОНТАКТ С СЕВЕРА!</value>
+  <comment>CONTACT NORTH!</comment>
+</data>
+<data name="EmoteName.Contacteast" xml:space="preserve">
+  <value>контакт с востока</value>
+  <comment>contact east</comment>
+</data>
+<data name="Emote.ContactEast" xml:space="preserve">
+  <value>КОНТАКТ С ВОСТОКА!</value>
+  <comment>CONTACT EAST!</comment>
+</data>
+<data name="EmoteName.Contactsouth" xml:space="preserve">
+  <value>контакт с юга</value>
+  <comment>contact south</comment>
+</data>
+<data name="Emote.ContactSouth" xml:space="preserve">
+  <value>КОНТАКТ С ЮГА!</value>
+  <comment>CONTACT SOUTH!</comment>
+</data>
+<data name="EmoteName.Contactwest" xml:space="preserve">
+  <value>контакт с запада</value>
+  <comment>contact west</comment>
+</data>
+<data name="Emote.ContactWest" xml:space="preserve">
+  <value>КОНТАКТ С ЗАПАДА!</value>
+  <comment>CONTACT WEST!</comment>
+</data>
+<data name="EmoteName.Hello" xml:space="preserve">
+  <value>привет</value>
+  <comment>hello</comment>
+</data>
+<data name="Emote.Hello.Hello" xml:space="preserve">
+  <value>Здравствуйте.</value>
+  <comment>Hello.</comment>
+</data>
+<data name="Emote.Hello.Hi" xml:space="preserve">
+  <value>Привет.</value>
+  <comment>Hi.</comment>
+</data>
+<data name="Emote.Hello.Hey" xml:space="preserve">
+  <value>Салют.</value>
+  <comment>Hey.</comment>
+</data>
+<data name="Emote.Hello.Howdy" xml:space="preserve">
+  <value>Здорово.</value>
+  <comment>Howdy.</comment>
+</data>
+<data name="Emote.Hello.HeyThere" xml:space="preserve">
+  <value>Эй, привет.</value>
+  <comment>Hey there.</comment>
+</data>
+<data name="Emote.Hello.HiThere" xml:space="preserve">
+  <value>Приветствую.</value>
+  <comment>Hi there.</comment>
+</data>
+<data name="EmoteName.Yougood" xml:space="preserve">
+  <value>ты в порядке</value>
+  <comment>you good</comment>
+</data>
+<data name="Emote.YouGood.YouGood" xml:space="preserve">
+  <value>Ты как?</value>
+  <comment>You good?</comment>
+</data>
+<data name="Emote.YouGood.YouOkay" xml:space="preserve">
+  <value>Ты в порядке?</value>
+  <comment>You okay?</comment>
+</data>
+<data name="Emote.YouGood.YouAlright" xml:space="preserve">
+  <value>Ты в норме?</value>
+  <comment>You alright?</comment>
+</data>
+<data name="Emote.YouGood.EverythingOkay" xml:space="preserve">
+  <value>Всё хорошо?</value>
+  <comment>Everything okay?</comment>
+</data>
 <data name="GhostEvent.VehicleCrash.Title" xml:space="preserve">
   <value>КРУШЕНИЕ ТЕХНИКИ</value>
   <comment>VEHICLE CRASH</comment>
@@ -88704,12 +89360,20 @@ The file is looked up beside this language file first, then under the game's Con
   <comment>MEDIC LAST STAND</comment>
 </data>
 <data name="GhostEvent.WireBreach.Title" xml:space="preserve">
-  <value>ПРОРЫВ ОГРАЖДЕНИЯ</value>
+  <value>ПРОРЫВ ЗАГРАЖДЕНИЯ</value>
   <comment>WIRE BREACH</comment>
 </data>
 <data name="GhostEvent.CommandoRaid.Title" xml:space="preserve">
   <value>НАЛЁТ КОММАНДОС</value>
   <comment>COMMANDO RAID</comment>
+</data>
+<data name="GhostEvent.SuperRaid.Title" xml:space="preserve">
+  <value>МАССОВЫЙ НАЛЁТ</value>
+  <comment>SUPER RAID</comment>
+</data>
+<data name="GhostEvent.TrenchFill.Title" xml:space="preserve">
+  <value>ЗАСЫПКА ТРАНШЕИ</value>
+  <comment>TRENCH FILL</comment>
 </data>
 <data name="TitleCard.BaseEstablished.Caption" xml:space="preserve">
   <value>БАЗА РАЗВЁРНУТА</value>
@@ -88895,6 +89559,10 @@ The file is looked up beside this language file first, then under the game's Con
   <value>~тест. широкая постройка</value>
   <comment>~test wide structure</comment>
 </data>
+<data name="Construction.Test.Construction.BuildMarkBare.DisplayName" xml:space="preserve">
+  <value>~тест. разметка стройки: пустая</value>
+  <comment>~test bare build mark</comment>
+</data>
 <data name="Construction.Wood.Barricade.DisplayName" xml:space="preserve">
   <value>деревянная баррикада</value>
   <comment>wooden barricade</comment>
@@ -88928,7 +89596,7 @@ The file is looked up beside this language file first, then under the game's Con
   <comment>wall girder</comment>
 </data>
 <data name="Construction.Plasteel.RazorWire.DisplayName" xml:space="preserve">
-  <value>армированная колючая лента</value>
+  <value>колючая лента</value>
   <comment>razor wire</comment>
 </data>
 <data name="Construction.BarbedWire.Entanglement.DisplayName" xml:space="preserve">
@@ -88995,6 +89663,14 @@ The file is looked up beside this language file first, then under the game's Con
   <value>бежевые детали стола</value>
   <comment>tan table parts</comment>
 </data>
+<data name="Construction.Metal.GrayTableKit.DisplayName" xml:space="preserve">
+  <value>серые детали стола</value>
+  <comment>gray table parts</comment>
+</data>
+<data name="Construction.Plasteel.ReinforcedTableKit.DisplayName" xml:space="preserve">
+  <value>усиленные детали стола</value>
+  <comment>reinforced table parts</comment>
+</data>
 <data name="Construction.SentryTripod.DisplayName" xml:space="preserve">
   <value>тренога турели</value>
   <comment>sentry tripod</comment>
@@ -89008,7 +89684,7 @@ The file is looked up beside this language file first, then under the game's Con
   <comment>containment emitter</comment>
 </data>
 <data name="Construction.VehicleMount.DisplayName" xml:space="preserve">
-  <value>оружейная установка на технику</value>
+  <value>оружейная установка</value>
   <comment>vehicle weapon mount</comment>
 </data>
 <data name="Construction.Hardpoint.DisplayName" xml:space="preserve">
@@ -89138,6 +89814,54 @@ The file is looked up beside this language file first, then under the game's Con
 <data name="Construction.Bunker.DisplayName" xml:space="preserve">
   <value>укреплённый бункер</value>
   <comment>hardened bunker</comment>
+</data>
+<data name="Construction.PaperBag.DisplayName" xml:space="preserve">
+  <value>бумажный пакет</value>
+  <comment>paper bag</comment>
+</data>
+<data name="Construction.BunkerLarge.DisplayName" xml:space="preserve">
+  <value>большой укреплённый бункер</value>
+  <comment>large hardened bunker</comment>
+</data>
+<data name="Construction.MarkingChalk.SupplyZone.DisplayName" xml:space="preserve">
+  <value>зона снабжения</value>
+  <comment>supply zone</comment>
+</data>
+<data name="Construction.MarkingChalk.Trench.DisplayName" xml:space="preserve">
+  <value>разметка траншеи</value>
+  <comment>trench marking</comment>
+</data>
+<data name="Construction.MarkingChalk.Wall.DisplayName" xml:space="preserve">
+  <value>разметка стены</value>
+  <comment>wall marking</comment>
+</data>
+<data name="Construction.MarkingChalk.Power.DisplayName" xml:space="preserve">
+  <value>разметка питания</value>
+  <comment>power marking</comment>
+</data>
+<data name="Construction.MarkingChalk.Water.DisplayName" xml:space="preserve">
+  <value>разметка воды</value>
+  <comment>water marking</comment>
+</data>
+<data name="Construction.MarkingChalk.Fuel.DisplayName" xml:space="preserve">
+  <value>разметка топлива</value>
+  <comment>fuel marking</comment>
+</data>
+<data name="Construction.MarkingChalk.Ammo.DisplayName" xml:space="preserve">
+  <value>разметка боеприпасов</value>
+  <comment>ammo marking</comment>
+</data>
+<data name="Construction.MarkingChalk.Food.DisplayName" xml:space="preserve">
+  <value>разметка еды</value>
+  <comment>food marking</comment>
+</data>
+<data name="Construction.MarkingChalk.Wire.DisplayName" xml:space="preserve">
+  <value>разметка заграждения</value>
+  <comment>wire marking</comment>
+</data>
+<data name="Construction.MarkingChalk.Mines.DisplayName" xml:space="preserve">
+  <value>разметка минного поля</value>
+  <comment>minefield marking</comment>
 </data>
 <data name="Reagent.Medical.Coagulex.Name" xml:space="preserve">
   <value>Коагулекс</value>
@@ -90268,7 +90992,7 @@ The file is looked up beside this language file first, then under the game's Con
   <comment>Meat Protein</comment>
 </data>
 <data name="Reagent.Nutriment.Meat.Fish.Name" xml:space="preserve">
-  <value>Мясо рыбы</value>
+  <value>Рыбное мясо</value>
   <comment>Fish Meat</comment>
 </data>
 <data name="Reagent.Nutriment.Nuts.Name" xml:space="preserve">
@@ -90743,13 +91467,25 @@ The file is looked up beside this language file first, then under the game's Con
   <value>Сырая еда</value>
   <comment>Raw food</comment>
 </data>
+<data name="Reagent.Meal.Raw.1.Advice" xml:space="preserve">
+  <value>сырым есть неприятно</value>
+  <comment>unpleasant eaten raw</comment>
+</data>
 <data name="Reagent.Meal.Raw.2.Name" xml:space="preserve">
   <value>Сырая еда</value>
   <comment>Raw food</comment>
 </data>
+<data name="Reagent.Meal.Raw.2.Advice" xml:space="preserve">
+  <value>сырым есть опасно</value>
+  <comment>dangerous eaten raw</comment>
+</data>
 <data name="Reagent.Meal.Raw.3.Name" xml:space="preserve">
   <value>Сырая еда</value>
   <comment>Raw food</comment>
+</data>
+<data name="Reagent.Meal.Raw.3.Advice" xml:space="preserve">
+  <value>сырым есть опасно</value>
+  <comment>dangerous eaten raw</comment>
 </data>
 <data name="Condition.Fracture.DisplayName" xml:space="preserve">
   <value>перелом</value>
@@ -91667,6 +92403,10 @@ The file is looked up beside this language file first, then under the game's Con
   <value>Пожарный</value>
   <comment>Firefighter</comment>
 </data>
+<data name="Loadout.Anomaly.Chef.Name" xml:space="preserve">
+  <value>Шеф-повар</value>
+  <comment>Chef</comment>
+</data>
 <data name="Loadout.Anomaly.Marine.Medic.Name" xml:space="preserve">
   <value>Медик</value>
   <comment>Medic</comment>
@@ -91794,6 +92534,18 @@ The file is looked up beside this language file first, then under the game's Con
 <data name="Loadout.Anomaly.Commander.Name" xml:space="preserve">
   <value>Командир</value>
   <comment>Commander</comment>
+</data>
+<data name="Loadout.Ert.Engineer.Name" xml:space="preserve">
+  <value>Инженер</value>
+  <comment>Engineer</comment>
+</data>
+<data name="Loadout.Ert.Doctor.Name" xml:space="preserve">
+  <value>Врач</value>
+  <comment>Doctor</comment>
+</data>
+<data name="Loadout.Ert.Nurse.Name" xml:space="preserve">
+  <value>Медработник</value>
+  <comment>Nurse</comment>
 </data>
 <data name="RoleClass.Rifleman.Name" xml:space="preserve">
   <value>Стрелок</value>
