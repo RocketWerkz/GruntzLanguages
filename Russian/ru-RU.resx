@@ -279,6 +279,14 @@ The file is looked up beside this language file first, then under the game's Con
   <value>СЕРВЕР НЕ ПРИНИМАЕТ VPN, ПРОКСИ И TOR. ОТКЛЮЧИТЕ VPN И ПОДКЛЮЧИТЕСЬ СНОВА ИЛИ ПОПРОСИТЕ ДОСТУП У АДМИНА.</value>
   <comment>THIS SERVER DOES NOT ACCEPT VPN, PROXY OR TOR CONNECTIONS. DISCONNECT YOUR VPN AND RECONNECT, OR ASK AN ADMIN TO BE ALLOWED.</comment>
 </data>
+<data name="MainMenu.SuspiciousRefusedTitle" xml:space="preserve">
+  <value>ПОДОЗРИТЕЛЬНЫЙ АККАУНТ</value>
+  <comment>SUSPICIOUS ACCOUNT</comment>
+</data>
+<data name="MainMenu.SuspiciousRefusedLine" xml:space="preserve">
+  <value>ЭТОТ АККАУНТ ОТМЕЧЕН КАК ПОДОЗРИТЕЛЬНЫЙ И НЕ МОЖЕТ ЗАЙТИ НА ЭТОТ СЕРВЕР. ЕСЛИ ВЫ СЧИТАЕТЕ ЭТО ОШИБКОЙ, СВЯЖИТЕСЬ С АДМИНИСТРАЦИЕЙ.</value>
+  <comment>THIS ACCOUNT HAS BEEN FLAGGED AS SUSPICIOUS AND CANNOT JOIN THIS SERVER. CONTACT THE ADMINISTRATORS IF YOU BELIEVE THIS IS A MISTAKE.</comment>
+</data>
 <data name="MainMenu.CloseLabel" xml:space="preserve">
   <value>ЗАКРЫТЬ</value>
   <comment>CLOSE</comment>
@@ -4991,6 +4999,10 @@ The file is looked up beside this language file first, then under the game's Con
   <value>Выдвинуть</value>
   <comment>Extend it</comment>
 </data>
+<data name="GunHud.OutOfCharge" xml:space="preserve">
+  <value>Нет заряда</value>
+  <comment>Out of charge</comment>
+</data>
 <data name="GunHud.Firemode.Semi" xml:space="preserve">
   <value>ОДИНОЧ.</value>
   <comment>SEMI</comment>
@@ -5818,6 +5830,10 @@ The file is looked up beside this language file first, then under the game's Con
 <data name="ContextMenu.BattleBuddy" xml:space="preserve">
   <value>Боевой товарищ</value>
   <comment>Battle Buddy</comment>
+</data>
+<data name="ContextMenu.Showcase" xml:space="preserve">
+  <value>Витрина</value>
+  <comment>Showcase</comment>
 </data>
 <data name="HealthScan.AnalyzerHeader" xml:space="preserve">
   <value>АНАЛИЗАТОР HF2</value>
@@ -9435,10 +9451,6 @@ The file is looked up beside this language file first, then under the game's Con
   <value>НЕ ПОДКЛЮЧЕНО</value>
   <comment>NOT CONNECTED</comment>
 </data>
-<data name="CrtAhwooPanel.LinkedFallback" xml:space="preserve">
-  <value>В СЕТИ</value>
-  <comment>LINKED</comment>
-</data>
 <data name="SpawnIntro.HeaderLine" xml:space="preserve">
   <value>СПИСОК ПЕРСОНАЛА КОЛОНИИ // ТЕКУЩАЯ СМЕНА // ДУШ: {SOULS}</value>
   <comment>COLONY CREW MANIFEST // ACTIVE SHIFT // {SOULS} SOULS</comment>
@@ -9594,6 +9606,10 @@ The file is looked up beside this language file first, then under the game's Con
 <data name="CrtClassListPanel.BranchAviation" xml:space="preserve">
   <value>АВИАЦИЯ</value>
   <comment>AVIATION</comment>
+</data>
+<data name="CrtClassListPanel.BranchCommand" xml:space="preserve">
+  <value>КОМАНДОВАНИЕ</value>
+  <comment>COMMAND</comment>
 </data>
 <data name="CrtChatPanel.Title" xml:space="preserve">
   <value>ООС-КАНАЛ</value>
@@ -10403,10 +10419,6 @@ The file is looked up beside this language file first, then under the game's Con
   <value>{CAUSE} // {TIME}</value>
   <comment>{CAUSE} // {TIME}</comment>
 </data>
-<data name="EorScreen.PromotionsTitle" xml:space="preserve">
-  <value>ПОВЫШЕНИЯ</value>
-  <comment>PROMOTIONS</comment>
-</data>
 <data name="EorScreen.YourPromotionChip" xml:space="preserve">
   <value>ВАШЕ ПОВЫШЕНИЕ</value>
   <comment>YOUR PROMOTION</comment>
@@ -10519,9 +10531,9 @@ The file is looked up beside this language file first, then under the game's Con
   <value>УДАРЫ МОЛНИИ</value>
   <comment>STRUCK BY LIGHTNING</comment>
 </data>
-<data name="EorScreen.StatHeadshots" xml:space="preserve">
-  <value>ПОПАДАНИЙ В ГОЛОВУ</value>
-  <comment>HEADSHOTS LANDED</comment>
+<data name="EorScreen.StatHeadshotKills" xml:space="preserve">
+  <value>УБИТО В ГОЛОВУ</value>
+  <comment>HEADSHOT KILLS</comment>
 </data>
 <data name="EorScreen.StatEastKilled" xml:space="preserve">
   <value>УБИТО СОЛДАТ ВОСТОКА</value>
@@ -10550,6 +10562,10 @@ The file is looked up beside this language file first, then under the game's Con
 <data name="EorScreen.StatVehicleRepair" xml:space="preserve">
   <value>УРОН ТЕХНИКИ: ПОЧИНЕН</value>
   <comment>VEHICLE DAMAGE REPAIRED</comment>
+</data>
+<data name="EorScreen.StatMeleeKills" xml:space="preserve">
+  <value>УБИТО В БЛИЖНЕМ БОЮ</value>
+  <comment>MELEE KILLS</comment>
 </data>
 <data name="EorScreen.StatUnknown" xml:space="preserve">
   <value>~НЕИЗВЕСТНАЯ СТАТИСТИКА</value>
@@ -15422,6 +15438,350 @@ The file is looked up beside this language file first, then under the game's Con
 <data name="CrtTipGrid.GroupHours" xml:space="preserve">
   <value>{HOURS} Ч</value>
   <comment>{HOURS}H</comment>
+</data>
+<data name="Showcase.Title" xml:space="preserve">
+  <value>ВИТРИНА</value>
+  <comment>SHOWCASE</comment>
+</data>
+<data name="Showcase.TitleOther" xml:space="preserve">
+  <value>ВИТРИНА // {NAME}</value>
+  <comment>SHOWCASE // {NAME}</comment>
+</data>
+<data name="Showcase.Tab" xml:space="preserve">
+  <value>ВИТРИНА</value>
+  <comment>SHOWCASE</comment>
+</data>
+<data name="Showcase.TabStatistics" xml:space="preserve">
+  <value>СТАТИСТИКА</value>
+  <comment>STATISTICS</comment>
+</data>
+<data name="Showcase.TabPromotions" xml:space="preserve">
+  <value>ПОВЫШЕНИЯ</value>
+  <comment>PROMOTIONS</comment>
+</data>
+<data name="Showcase.StatisticsNote" xml:space="preserve">
+  <value>Статистика за раунд идёт в зачёт наград раунда, но многие постоянные показатели учитываются, только если вы дожили до эвакуации.</value>
+  <comment>Statistics during a round will count towards round awards, but many persistent statistics are only counted if you successfully survive a round to extraction.</comment>
+</data>
+<data name="Showcase.FootPromotions" xml:space="preserve">
+  <value>НАВЕДИТЕ НА ЗВАНИЕ: ДАТА ПОЛУЧЕНИЯ</value>
+  <comment>HOVER A RANK FOR ITS DATE</comment>
+</data>
+<data name="Showcase.NoRecord" xml:space="preserve">
+  <value>В ЛИЧНОМ ДЕЛЕ НЕТ ЗАПИСЕЙ</value>
+  <comment>NO RECORD ON FILE</comment>
+</data>
+<data name="Showcase.NoPromotions" xml:space="preserve">
+  <value>ПОВЫШЕНИЙ НЕТ</value>
+  <comment>NO PROMOTIONS ON RECORD</comment>
+</data>
+<data name="Showcase.NoRoleTime" xml:space="preserve">
+  <value>НЕТ ВРЕМЕНИ В РОЛЯХ</value>
+  <comment>NO ROLE TIME ON RECORD</comment>
+</data>
+<data name="Showcase.ListedPromoted" xml:space="preserve">
+  <value>РОЛИ С ПОВЫШЕНИЕМ</value>
+  <comment>ROLES WITH A PROMOTION</comment>
+</data>
+<data name="Showcase.ListedAll" xml:space="preserve">
+  <value>ВСЕ СЫГРАННЫЕ РОЛИ</value>
+  <comment>EVERY ROLE PLAYED</comment>
+</data>
+<data name="Showcase.ShowAll" xml:space="preserve">
+  <value>ПОКАЗАТЬ ВСЕ</value>
+  <comment>SHOW ALL</comment>
+</data>
+<data name="Showcase.Enlisted" xml:space="preserve">
+  <value>ЗАЧИСЛЕНИЕ</value>
+  <comment>ENLISTED</comment>
+</data>
+<data name="Showcase.DaysActive" xml:space="preserve">
+  <value>ДНЕЙ НА СЛУЖБЕ</value>
+  <comment>DAYS ON ACTIVE DUTY</comment>
+</data>
+<data name="Showcase.HoursInField" xml:space="preserve">
+  <value>ЧАСОВ В ПОЛЕ</value>
+  <comment>HOURS IN THE FIELD</comment>
+</data>
+<data name="Showcase.RoundsDeployed" xml:space="preserve">
+  <value>РАУНДОВ СЫГРАНО</value>
+  <comment>ROUNDS DEPLOYED</comment>
+</data>
+<data name="Showcase.Extractions" xml:space="preserve">
+  <value>ЭВАКУАЦИЙ</value>
+  <comment>EXTRACTIONS</comment>
+</data>
+<data name="Showcase.RoleHours" xml:space="preserve">
+  <value>{HOURS} Ч</value>
+  <comment>{HOURS} HOURS</comment>
+</data>
+<data name="Showcase.ToNextRank" xml:space="preserve">
+  <value>{HOURS} Ч ДО ЗВАНИЯ {RANK}</value>
+  <comment>{HOURS} TO {RANK}</comment>
+</data>
+<data name="Showcase.TopRank" xml:space="preserve">
+  <value>ВЫСШЕЕ ЗВАНИЕ</value>
+  <comment>TOP RANK</comment>
+</data>
+<data name="Showcase.RankAsks" xml:space="preserve">
+  <value>{HOURS} Ч</value>
+  <comment>{HOURS} H</comment>
+</data>
+<data name="Showcase.BeforeRecords" xml:space="preserve">
+  <value>ДО УЧЁТА</value>
+  <comment>BEFORE RECORDS</comment>
+</data>
+<data name="Showcase.OnOrBefore" xml:space="preserve">
+  <value>НЕ ПОЗЖЕ {DATE}</value>
+  <comment>ON OR BEFORE {DATE}</comment>
+</data>
+<data name="Showcase.Forfeited" xml:space="preserve">
+  <value>АННУЛИРОВАНО {DATE} // ВСЕГО АННУЛИРОВАНО ЧАСОВ: {HOURS}</value>
+  <comment>FORFEITED {DATE} // {HOURS} HOURS FORFEITED IN ALL</comment>
+</data>
+<data name="Showcase.NoRanks" xml:space="preserve">
+  <value>У ЭТОЙ РОЛИ НЕТ ЗВАНИЙ</value>
+  <comment>THIS ROLE HAS NO RANKS</comment>
+</data>
+<data name="Showcase.TipBeforeRecords" xml:space="preserve">
+  <value>ПОЛУЧЕНО ДО НАЧАЛА УЧЁТА ДАТ ПОВЫШЕНИЙ</value>
+  <comment>HELD BEFORE PROMOTION DATES WERE KEPT</comment>
+</data>
+<data name="Showcase.TipAsks" xml:space="preserve">
+  <value>НУЖНО ЧАСОВ: {HOURS}</value>
+  <comment>ASKS {HOURS} HOURS</comment>
+</data>
+<data name="Showcase.TipForfeited" xml:space="preserve">
+  <value>АННУЛИРОВАНО {DATE}</value>
+  <comment>FORFEITED {DATE}</comment>
+</data>
+<data name="Showcase.ViewingOther" xml:space="preserve">
+  <value>ПРОСМОТР ДРУГОГО ИГРОКА</value>
+  <comment>VIEWING ANOTHER PLAYER</comment>
+</data>
+<data name="Showcase.FootHint" xml:space="preserve">
+  <value>НАВЕДИТЕ НА НАГРАДУ: ЗА ЧТО ВРУЧЕНА</value>
+  <comment>HOVER A PIECE FOR ITS CITATION</comment>
+</data>
+<data name="Showcase.FootAccount" xml:space="preserve">
+  <value>AHWOO {NAME}</value>
+  <comment>AHWOO {NAME}</comment>
+</data>
+<data name="Showcase.Requesting" xml:space="preserve">
+  <value>~ЗАПРОС ЛИЧНОГО ДЕЛА</value>
+  <comment>~REQUESTING RECORD</comment>
+</data>
+<data name="Showcase.Unavailable" xml:space="preserve">
+  <value>ЛИЧНОЕ ДЕЛО НЕДОСТУПНО</value>
+  <comment>RECORD UNAVAILABLE</comment>
+</data>
+<data name="Showcase.NoAwards" xml:space="preserve">
+  <value>НАГРАД НЕТ</value>
+  <comment>NO AWARDS ON RECORD</comment>
+</data>
+<data name="Showcase.UnknownName" xml:space="preserve">
+  <value>~НЕИЗВЕСТНО</value>
+  <comment>~UNKNOWN</comment>
+</data>
+<data name="Showcase.NewTag" xml:space="preserve">
+  <value>НОВОЕ</value>
+  <comment>NEW</comment>
+</data>
+<data name="Showcase.Chip" xml:space="preserve">
+  <value>ВИТРИНА</value>
+  <comment>SHOWCASE</comment>
+</data>
+<data name="Showcase.ClickLine" xml:space="preserve">
+  <value>КЛИК: ВИТРИНА</value>
+  <comment>CLICK: SHOWCASE</comment>
+</data>
+<data name="Showcase.RankName" xml:space="preserve">
+  <value>{RANK} {NAME}</value>
+  <comment>{RANK} {NAME}</comment>
+</data>
+<data name="Showcase.RankRole" xml:space="preserve">
+  <value>{RANK} // {ROLE}</value>
+  <comment>{RANK} // {ROLE}</comment>
+</data>
+<data name="Showcase.KindRibbon" xml:space="preserve">
+  <value>ЛЕНТА</value>
+  <comment>RIBBON</comment>
+</data>
+<data name="Showcase.KindMedal" xml:space="preserve">
+  <value>МЕДАЛЬ</value>
+  <comment>MEDAL</comment>
+</data>
+<data name="Showcase.KindBadge" xml:space="preserve">
+  <value>ЗНАК</value>
+  <comment>BADGE</comment>
+</data>
+<data name="Showcase.AwardedTo" xml:space="preserve">
+  <value>КОМУ ВРУЧЕНО: {NAME}</value>
+  <comment>AWARDED TO {NAME}</comment>
+</data>
+<data name="Showcase.AwardedTimes" xml:space="preserve">
+  <value>ВРУЧЕНО РАЗ: {COUNT}</value>
+  <comment>AWARDED {COUNT} TIMES</comment>
+</data>
+<data name="Showcase.GrantPlace" xml:space="preserve">
+  <value>{MAP} // {MODE}</value>
+  <comment>{MAP} // {MODE}</comment>
+</data>
+<data name="Showcase.CitedBy" xml:space="preserve">
+  <value>ОТ КОГО: {NAME}</value>
+  <comment>CITED BY {NAME}</comment>
+</data>
+<data name="Showcase.BadgeOne" xml:space="preserve">
+  <value>ЗНАКОВ: {COUNT}</value>
+  <comment>{COUNT} BADGE</comment>
+</data>
+<data name="Showcase.BadgeMany" xml:space="preserve">
+  <value>ЗНАКОВ: {COUNT}</value>
+  <comment>{COUNT} BADGES</comment>
+</data>
+<data name="Showcase.MedalOne" xml:space="preserve">
+  <value>МЕДАЛЕЙ: {COUNT}</value>
+  <comment>{COUNT} MEDAL</comment>
+</data>
+<data name="Showcase.MedalMany" xml:space="preserve">
+  <value>МЕДАЛЕЙ: {COUNT}</value>
+  <comment>{COUNT} MEDALS</comment>
+</data>
+<data name="Showcase.RibbonOne" xml:space="preserve">
+  <value>ЛЕНТ: {COUNT}</value>
+  <comment>{COUNT} RIBBON</comment>
+</data>
+<data name="Showcase.RibbonMany" xml:space="preserve">
+  <value>ЛЕНТ: {COUNT}</value>
+  <comment>{COUNT} RIBBONS</comment>
+</data>
+<data name="Showcase.TabRibbons" xml:space="preserve">
+  <value>ЛЕНТЫ</value>
+  <comment>RIBBONS</comment>
+</data>
+<data name="Showcase.FootRibbons" xml:space="preserve">
+  <value>НАВЕДИТЕ НА ЛЕНТУ: ЗА ЧТО ВРУЧАЕТСЯ</value>
+  <comment>HOVER A RIBBON FOR ITS CITATION</comment>
+</data>
+<data name="Showcase.ListedRibbons" xml:space="preserve">
+  <value>ЛЕНТЫ С ПРОГРЕССОМ // СНАЧАЛА БЛИЖАЙШИЕ</value>
+  <comment>RIBBONS IN PROGRESS // NEAREST FIRST</comment>
+</data>
+<data name="Showcase.ListedEveryRibbon" xml:space="preserve">
+  <value>ВСЕ ЛЕНТЫ</value>
+  <comment>EVERY RIBBON</comment>
+</data>
+<data name="Showcase.NoRibbonProgress" xml:space="preserve">
+  <value>НЕТ ЛЕНТ С ПРОГРЕССОМ</value>
+  <comment>NO RIBBON IN PROGRESS</comment>
+</data>
+<data name="Showcase.HoursOnCommandStaff" xml:space="preserve">
+  <value>ЧАСОВ В КОМАНДОВАНИИ</value>
+  <comment>HOURS ON COMMAND STAFF</comment>
+</data>
+<data name="Showcase.RibbonNotHeld" xml:space="preserve">
+  <value>НЕ ПОЛУЧЕНА</value>
+  <comment>NOT HELD</comment>
+</data>
+<data name="Showcase.RibbonHeld" xml:space="preserve">
+  <value>ПОЛУЧЕНА</value>
+  <comment>HELD</comment>
+</data>
+<data name="Showcase.RibbonFirstAward" xml:space="preserve">
+  <value>ПЕРВАЯ НАГРАДА</value>
+  <comment>FIRST AWARD</comment>
+</data>
+<data name="Showcase.RibbonAwardNumber" xml:space="preserve">
+  <value>НАГРАДА {COUNT}</value>
+  <comment>AWARD {COUNT}</comment>
+</data>
+<data name="Showcase.RibbonCount" xml:space="preserve">
+  <value>{VALUE} / {TOTAL}</value>
+  <comment>{VALUE} / {TOTAL}</comment>
+</data>
+<data name="Showcase.RibbonToGo" xml:space="preserve">
+  <value>ОСТАЛОСЬ {VALUE}</value>
+  <comment>{VALUE} TO GO</comment>
+</data>
+<data name="Showcase.RibbonNoCounter" xml:space="preserve">
+  <value>БЕЗ СЧЁТЧИКА // {CITATION}</value>
+  <comment>NO COUNTER // {CITATION}</comment>
+</data>
+<data name="Showcase.RibbonComplete" xml:space="preserve">
+  <value>ПОЛУЧЕНА // СЛЕДУЮЩИХ НАГРАД НЕТ</value>
+  <comment>HELD // NOTHING FURTHER TO EARN</comment>
+</data>
+<data name="Showcase.RibbonTipNext" xml:space="preserve">
+  <value>СЛЕДУЮЩАЯ НАГРАДА: {TOTAL}</value>
+  <comment>NEXT AWARD AT {TOTAL}</comment>
+</data>
+<data name="Showcase.RibbonAwards" xml:space="preserve">
+  <value>НАГРАД: {COUNT}</value>
+  <comment>{COUNT} AWARDS</comment>
+</data>
+<data name="AwardCard.Title" xml:space="preserve">
+  <value>ПОВЫШЕНИЯ И НАГРАДЫ</value>
+  <comment>PROMOTIONS AND AWARDS</comment>
+</data>
+<data name="AwardCard.YourAwardChip" xml:space="preserve">
+  <value>ВАША НАГРАДА</value>
+  <comment>YOUR AWARD</comment>
+</data>
+<data name="CommandTablet.SupplyLead" xml:space="preserve">
+  <value>Вызывает запасную консоль снабжения: её сбросят на парашюте рядом с вами. На случай, если команда потеряла все консоли.</value>
+  <comment>Calls a replacement supply console down by parachute near you, for when the team has lost every one.</comment>
+</data>
+<data name="CommandTablet.BeaconLabel" xml:space="preserve">
+  <value>МАЯК СНАБЖЕНИЯ</value>
+  <comment>SUPPLY BEACON</comment>
+</data>
+<data name="CommandTablet.BeaconCalled" xml:space="preserve">
+  <value>АКТИВИРОВАН</value>
+  <comment>CALLED</comment>
+</data>
+<data name="CommandTablet.BeaconNotCalled" xml:space="preserve">
+  <value>НЕ АКТИВИРОВАН</value>
+  <comment>NOT CALLED</comment>
+</data>
+<data name="CommandTablet.ConsolesLabel" xml:space="preserve">
+  <value>КОНСОЛИ СНАБЖЕНИЯ</value>
+  <comment>SUPPLY CONSOLES</comment>
+</data>
+<data name="CommandTablet.ConsolesNoneLeft" xml:space="preserve">
+  <value>НЕ ОСТАЛОСЬ</value>
+  <comment>NONE LEFT</comment>
+</data>
+<data name="CommandTablet.ConsolesOnField" xml:space="preserve">
+  <value>НА ПОЛЕ</value>
+  <comment>ON THE FIELD</comment>
+</data>
+<data name="CommandTablet.ConsolesCrateInbound" xml:space="preserve">
+  <value>ЯЩИК В ПУТИ</value>
+  <comment>CRATE INBOUND</comment>
+</data>
+<data name="CommandTablet.RequestConsole" xml:space="preserve">
+  <value>ЗАПРОСИТЬ КОНСОЛЬ</value>
+  <comment>REQUEST CONSOLE</comment>
+</data>
+<data name="CommandTablet.StatusCallBeacon" xml:space="preserve">
+  <value>СНАЧАЛА АКТИВИРУЙТЕ МАЯК СНАБЖЕНИЯ</value>
+  <comment>CALL THE SUPPLY BEACON FIRST</comment>
+</data>
+<data name="CommandTablet.StatusOnField" xml:space="preserve">
+  <value>КОНСОЛЬ СНАБЖЕНИЯ УЖЕ НА ПОЛЕ</value>
+  <comment>A SUPPLY CONSOLE IS ON THE FIELD</comment>
+</data>
+<data name="CommandTablet.StatusInbound" xml:space="preserve">
+  <value>ЯЩИК С КОНСОЛЬЮ В ПУТИ</value>
+  <comment>CONSOLE CRATE INBOUND</comment>
+</data>
+<data name="CommandTablet.StatusAvailableIn" xml:space="preserve">
+  <value>ДОСТУПНО ЧЕРЕЗ</value>
+  <comment>AVAILABLE IN</comment>
+</data>
+<data name="CommandTablet.StatusReady" xml:space="preserve">
+  <value>ГОТОВО</value>
+  <comment>READY</comment>
 </data>
 <data name="Def.Test.Pristine.Bottle.DisplayName" xml:space="preserve">
   <value>тест. нетронутая бутылка</value>
@@ -85019,6 +85379,10 @@ The file is looked up beside this language file first, then under the game's Con
   <value>ящик магазинов M4RA</value>
   <comment>M4RA magazine crate</comment>
 </data>
+<data name="Def.Obj.Structure.Closet.Crate.Field.Ammunition.DeagleMagazines.Descending.DisplayName" xml:space="preserve">
+  <value>ящик магазинов Desert Eagle</value>
+  <comment>Desert Eagle magazine crate</comment>
+</data>
 <data name="Def.Obj.Structure.Closet.Crate.Field.Medical.Supplies.Descending.DisplayName" xml:space="preserve">
   <value>полевой медицинский ящик</value>
   <comment>field medical crate</comment>
@@ -86142,6 +86506,10 @@ The file is looked up beside this language file first, then under the game's Con
 <data name="CommandTablet.Tab.Settings" xml:space="preserve">
   <value>НАСТРОЙКИ</value>
   <comment>SETTINGS</comment>
+</data>
+<data name="CommandTablet.Tab.Supply" xml:space="preserve">
+  <value>СНАБЖЕНИЕ</value>
+  <comment>SUPPLY</comment>
 </data>
 <data name="CommandTablet.Announce.Title" xml:space="preserve">
   <value>ОБЪЯВЛЕНИЕ КОМАНДОВАНИЯ</value>
@@ -87468,8 +87836,8 @@ The file is looked up beside this language file first, then under the game's Con
   <comment>HEADHUNTER</comment>
 </data>
 <data name="Honor.Headhunter.Flavor" xml:space="preserve">
-  <value>больше всего попаданий в голову, не меньше сотни</value>
-  <comment>most headshots landed, a hundred at the least</comment>
+  <value>больше всего убийств выстрелом в голову, не меньше сотни</value>
+  <comment>most enemies killed by a shot to the head, a hundred at the least</comment>
 </data>
 <data name="Honor.BodyCount.Name" xml:space="preserve">
   <value>ГОРА ТРУПОВ</value>
@@ -87558,6 +87926,234 @@ The file is looked up beside this language file first, then under the game's Con
 <data name="Honor.CrewChief.Flavor" xml:space="preserve">
   <value>больше всего починенного урона техники</value>
   <comment>most vehicle damage repaired</comment>
+</data>
+<data name="Award.Reaper.Name" xml:space="preserve">
+  <value>Жнец</value>
+  <comment>Reaper</comment>
+</data>
+<data name="Award.Reaper.Citation" xml:space="preserve">
+  <value>За награду раунда «Жнец».</value>
+  <comment>Held the Reaper honor at the end of a round.</comment>
+</data>
+<data name="Award.Warlord.Name" xml:space="preserve">
+  <value>Воевода</value>
+  <comment>Warlord</comment>
+</data>
+<data name="Award.Warlord.Citation" xml:space="preserve">
+  <value>За награду раунда «Воевода».</value>
+  <comment>Held the Warlord honor at the end of a round.</comment>
+</data>
+<data name="Award.Valkyrie.Name" xml:space="preserve">
+  <value>Валькирия</value>
+  <comment>Valkyrie</comment>
+</data>
+<data name="Award.Valkyrie.Citation" xml:space="preserve">
+  <value>За награду раунда «Валькирия».</value>
+  <comment>Held the Valkyrie honor at the end of a round.</comment>
+</data>
+<data name="Award.CodeBlue.Name" xml:space="preserve">
+  <value>Синий код</value>
+  <comment>Code Blue</comment>
+</data>
+<data name="Award.CodeBlue.Citation" xml:space="preserve">
+  <value>За награду раунда «Синий код».</value>
+  <comment>Held the Code Blue honor at the end of a round.</comment>
+</data>
+<data name="Award.LastCall.Name" xml:space="preserve">
+  <value>Последний рейс</value>
+  <comment>Last Call</comment>
+</data>
+<data name="Award.LastCall.Citation" xml:space="preserve">
+  <value>За награду раунда «Последний рейс».</value>
+  <comment>Held the Last Call honor at the end of a round.</comment>
+</data>
+<data name="Award.Marked.Name" xml:space="preserve">
+  <value>Метка Древнего</value>
+  <comment>Marked</comment>
+</data>
+<data name="Award.Marked.Citation" xml:space="preserve">
+  <value>За награду раунда «Метка Древнего».</value>
+  <comment>Held the Marked honor at the end of a round.</comment>
+</data>
+<data name="Award.ServiceYears.Name" xml:space="preserve">
+  <value>Годы службы</value>
+  <comment>Years of Service</comment>
+</data>
+<data name="Award.ServiceYears.Citation" xml:space="preserve">
+  <value>Годы на службе.</value>
+  <comment>Years on active duty.</comment>
+</data>
+<data name="Award.Service180.Name" xml:space="preserve">
+  <value>180 дней службы</value>
+  <comment>180 Days Service</comment>
+</data>
+<data name="Award.Service180.Citation" xml:space="preserve">
+  <value>180 дней на службе.</value>
+  <comment>180 days on active duty.</comment>
+</data>
+<data name="Award.Service90.Name" xml:space="preserve">
+  <value>90 дней службы</value>
+  <comment>90 Days Service</comment>
+</data>
+<data name="Award.Service90.Citation" xml:space="preserve">
+  <value>90 дней на службе.</value>
+  <comment>90 days on active duty.</comment>
+</data>
+<data name="Award.Service30.Name" xml:space="preserve">
+  <value>30 дней службы</value>
+  <comment>30 Days Service</comment>
+</data>
+<data name="Award.Service30.Citation" xml:space="preserve">
+  <value>30 дней на службе.</value>
+  <comment>30 days on active duty.</comment>
+</data>
+<data name="Award.PurpleHeart.Name" xml:space="preserve">
+  <value>Пурпурное сердце</value>
+  <comment>Purple Heart</comment>
+</data>
+<data name="Award.PurpleHeart.Citation" xml:space="preserve">
+  <value>Ранение в бою.</value>
+  <comment>Wounded in action.</comment>
+</data>
+<data name="Award.PilotWings.Name" xml:space="preserve">
+  <value>Крылья пилота</value>
+  <comment>Pilot Wings</comment>
+</data>
+<data name="Award.PilotWings.Citation" xml:space="preserve">
+  <value>Квалификация пилота.</value>
+  <comment>Qualified as a pilot.</comment>
+</data>
+<data name="Award.CombatLifesaver.Name" xml:space="preserve">
+  <value>Лента боевого спасателя</value>
+  <comment>Combat Lifesaver Ribbon</comment>
+</data>
+<data name="Award.CombatLifesaver.Citation" xml:space="preserve">
+  <value>За 100 реанимаций и за каждый следующий рубеж.</value>
+  <comment>For 100 casualties revived, and for each milestone beyond.</comment>
+</data>
+<data name="Award.AerialAchievement.Name" xml:space="preserve">
+  <value>Лента за лётные заслуги</value>
+  <comment>Aerial Achievement Ribbon</comment>
+</data>
+<data name="Award.AerialAchievement.Citation" xml:space="preserve">
+  <value>За 20 часов в полёте и за каждый следующий рубеж.</value>
+  <comment>For 20 hours of flight time, and for each milestone beyond.</comment>
+</data>
+<data name="Award.AerialGunnery.Name" xml:space="preserve">
+  <value>Отличие за воздушную стрельбу</value>
+  <comment>Aerial Gunnery Commendation</comment>
+</data>
+<data name="Award.AerialGunnery.Citation" xml:space="preserve">
+  <value>За 25 000 убийств оружием техники и за каждый следующий рубеж.</value>
+  <comment>For 25,000 kills with vehicle weapons, and for each milestone beyond.</comment>
+</data>
+<data name="Award.TechnicalService.Name" xml:space="preserve">
+  <value>Отличие за техническую службу</value>
+  <comment>Technical Service Commendation</comment>
+</data>
+<data name="Award.TechnicalService.Citation" xml:space="preserve">
+  <value>За 10 000 единиц починенного урона техники и за каждый следующий рубеж.</value>
+  <comment>For 10,000 points of vehicle damage repaired, and for each milestone beyond.</comment>
+</data>
+<data name="Award.FoodServices.Name" xml:space="preserve">
+  <value>Отличие за службу питания</value>
+  <comment>Food Services Commendation</comment>
+</data>
+<data name="Award.FoodServices.Citation" xml:space="preserve">
+  <value>За 5000 ед. приготовленной еды и за каждый следующий рубеж.</value>
+  <comment>For 5,000U of food cooked, and for each milestone beyond.</comment>
+</data>
+<data name="Award.ExpeditionaryService.Name" xml:space="preserve">
+  <value>Лента экспедиционной службы</value>
+  <comment>Expeditionary Service Ribbon</comment>
+</data>
+<data name="Award.ExpeditionaryService.Citation" xml:space="preserve">
+  <value>За каждые 150 эвакуаций.</value>
+  <comment>For every 150 extractions.</comment>
+</data>
+<data name="Award.CombatAction.Name" xml:space="preserve">
+  <value>Лента за участие в боях</value>
+  <comment>Combat Action Ribbon</comment>
+</data>
+<data name="Award.CombatAction.Citation" xml:space="preserve">
+  <value>За 1500 убитых солдат Востока и за каждый следующий рубеж.</value>
+  <comment>For 1,500 East soldiers killed, and for each milestone beyond.</comment>
+</data>
+<data name="Award.CloseQuartersCombat.Name" xml:space="preserve">
+  <value>Лента за ближний бой</value>
+  <comment>Close Quarters Combat Ribbon</comment>
+</data>
+<data name="Award.CloseQuartersCombat.Citation" xml:space="preserve">
+  <value>За 1000 зомби и солдат Востока, убитых в ближнем бою, и за каждый следующий рубеж.</value>
+  <comment>For 1,000 zombies and East soldiers killed in melee, and for each milestone beyond.</comment>
+</data>
+<data name="Award.QuarantineAction.Name" xml:space="preserve">
+  <value>Лента за бои в карантине</value>
+  <comment>Quarantine Action Ribbon</comment>
+</data>
+<data name="Award.QuarantineAction.Citation" xml:space="preserve">
+  <value>За 10 000 убитых зомби и за каждый следующий рубеж.</value>
+  <comment>For 10,000 zombies killed, and for each milestone beyond.</comment>
+</data>
+<data name="Award.ExpertMarksmanship.Name" xml:space="preserve">
+  <value>Лента за меткую стрельбу</value>
+  <comment>Expert Marksmanship Ribbon</comment>
+</data>
+<data name="Award.ExpertMarksmanship.Citation" xml:space="preserve">
+  <value>За 10 000 убийств выстрелом в голову и за каждый следующий рубеж.</value>
+  <comment>For 10,000 enemies killed by a shot to the head, and for each milestone beyond.</comment>
+</data>
+<data name="Award.MedicalSupport.Name" xml:space="preserve">
+  <value>Отличие за медобеспечение</value>
+  <comment>Medical Support Commendation</comment>
+</data>
+<data name="Award.MedicalSupport.Citation" xml:space="preserve">
+  <value>За 25 000 ед. приготовленных лекарств и за каждый следующий рубеж.</value>
+  <comment>For 25,000U of medicine prepared, and for each milestone beyond.</comment>
+</data>
+<data name="Award.PioneerSupport.Name" xml:space="preserve">
+  <value>Отличие за сапёрные работы</value>
+  <comment>Pioneer Support Commendation</comment>
+</data>
+<data name="Award.PioneerSupport.Citation" xml:space="preserve">
+  <value>За 5000 наполненных мешков и за каждый следующий рубеж.</value>
+  <comment>For 5,000 sandbags filled, and for each milestone beyond.</comment>
+</data>
+<data name="Award.CommandService.Name" xml:space="preserve">
+  <value>Лента командной службы</value>
+  <comment>Command Service Ribbon</comment>
+</data>
+<data name="Award.CommandService.Citation" xml:space="preserve">
+  <value>За 100 часов в командовании и за каждый следующий рубеж.</value>
+  <comment>For 100 hours served on the command staff, and for each milestone beyond.</comment>
+</data>
+<data name="Award.XenoCombatAction.Name" xml:space="preserve">
+  <value>Лента за бои с ксеноморфами</value>
+  <comment>Xeno Combat Action Ribbon</comment>
+</data>
+<data name="Award.XenoCombatAction.Citation" xml:space="preserve">
+  <value>За 1000 убитых ксеноморфов и за каждый следующий рубеж.</value>
+  <comment>For 1,000 xenomorphs killed, and for each milestone beyond.</comment>
+</data>
+<data name="Showcase.Section.Service" xml:space="preserve">
+  <value>СЛУЖБА</value>
+  <comment>SERVICE</comment>
+</data>
+<data name="Showcase.Section.Combat" xml:space="preserve">
+  <value>БОЙ</value>
+  <comment>COMBAT</comment>
+</data>
+<data name="Showcase.Section.Medical" xml:space="preserve">
+  <value>МЕДИЦИНА</value>
+  <comment>MEDICAL</comment>
+</data>
+<data name="Showcase.Section.EngineeringAndSupply" xml:space="preserve">
+  <value>ИНЖЕНЕРИЯ И СНАБЖЕНИЕ</value>
+  <comment>ENGINEERING AND SUPPLY</comment>
+</data>
+<data name="Showcase.Section.Movement" xml:space="preserve">
+  <value>ПЕРЕДВИЖЕНИЕ</value>
+  <comment>MOVEMENT</comment>
 </data>
 <data name="Trait.Veteran.Name" xml:space="preserve">
   <value>Ветеран</value>
@@ -87963,9 +88559,9 @@ The file is looked up beside this language file first, then under the game's Con
   <value>ответы</value>
   <comment>replies</comment>
 </data>
-<data name="EmoteCategory.Greetings" xml:space="preserve">
-  <value>приветствия</value>
-  <comment>greetings</comment>
+<data name="EmoteCategory.Social" xml:space="preserve">
+  <value>общение</value>
+  <comment>social</comment>
 </data>
 <data name="EmoteCategory.Gestures" xml:space="preserve">
   <value>жесты</value>
@@ -89294,6 +89890,130 @@ The file is looked up beside this language file first, then under the game's Con
 <data name="Emote.YouGood.EverythingOkay" xml:space="preserve">
   <value>Всё хорошо?</value>
   <comment>Everything okay?</comment>
+</data>
+<data name="EmoteName.Crazy" xml:space="preserve">
+  <value>безумие</value>
+  <comment>crazy</comment>
+</data>
+<data name="Emote.Crazy.Crazy" xml:space="preserve">
+  <value>Безумие.</value>
+  <comment>Crazy.</comment>
+</data>
+<data name="Emote.Crazy.ItsCrazy" xml:space="preserve">
+  <value>Это безумие.</value>
+  <comment>It's crazy.</comment>
+</data>
+<data name="Emote.Crazy.ThatsCrazy" xml:space="preserve">
+  <value>С ума сойти.</value>
+  <comment>That's crazy.</comment>
+</data>
+<data name="Emote.Crazy.ThisIsCrazy" xml:space="preserve">
+  <value>Это какое-то безумие.</value>
+  <comment>This is crazy.</comment>
+</data>
+<data name="Emote.Crazy.Insane" xml:space="preserve">
+  <value>Сумасшествие.</value>
+  <comment>Insane.</comment>
+</data>
+<data name="EmoteName.Showtime" xml:space="preserve">
+  <value>шоу начинается</value>
+  <comment>showtime</comment>
+</data>
+<data name="Emote.Showtime.Showtime" xml:space="preserve">
+  <value>Время шоу.</value>
+  <comment>Showtime.</comment>
+</data>
+<data name="Emote.Showtime.ItsShowtime" xml:space="preserve">
+  <value>Шоу начинается.</value>
+  <comment>It's showtime.</comment>
+</data>
+<data name="EmoteName.Iguess" xml:space="preserve">
+  <value>пожалуй</value>
+  <comment>i guess</comment>
+</data>
+<data name="Emote.IGuess.IGuess" xml:space="preserve">
+  <value>Ну, наверное.</value>
+  <comment>I guess.</comment>
+</data>
+<data name="Emote.IGuess.ISuppose" xml:space="preserve">
+  <value>Пожалуй.</value>
+  <comment>I suppose.</comment>
+</data>
+<data name="Emote.IGuess.IGuessSo" xml:space="preserve">
+  <value>Наверное, да.</value>
+  <comment>I guess so.</comment>
+</data>
+<data name="Emote.IGuess.ISupposeSo" xml:space="preserve">
+  <value>Пожалуй, да.</value>
+  <comment>I suppose so.</comment>
+</data>
+<data name="EmoteName.Nice" xml:space="preserve">
+  <value>неплохо</value>
+  <comment>nice</comment>
+</data>
+<data name="Emote.Nice.Nice" xml:space="preserve">
+  <value>Неплохо.</value>
+  <comment>Nice.</comment>
+</data>
+<data name="Emote.Nice.RealNice" xml:space="preserve">
+  <value>Очень неплохо.</value>
+  <comment>Real nice.</comment>
+</data>
+<data name="Emote.Nice.VeryNice" xml:space="preserve">
+  <value>Отлично.</value>
+  <comment>Very nice.</comment>
+</data>
+<data name="Emote.Nice.NiceOne" xml:space="preserve">
+  <value>Хорошо сработано.</value>
+  <comment>Nice one.</comment>
+</data>
+<data name="EmoteName.Dontcare" xml:space="preserve">
+  <value>всё равно</value>
+  <comment>don't care</comment>
+</data>
+<data name="Emote.DontCare.IDontCare" xml:space="preserve">
+  <value>Мне всё равно.</value>
+  <comment>I don't care.</comment>
+</data>
+<data name="Emote.DontCare.IReallyDontCare" xml:space="preserve">
+  <value>Мне совершенно всё равно.</value>
+  <comment>I really don't care.</comment>
+</data>
+<data name="Emote.DontCare.DontCare" xml:space="preserve">
+  <value>Плевать.</value>
+  <comment>Don't care.</comment>
+</data>
+<data name="Emote.DontCare.Whatever" xml:space="preserve">
+  <value>Без разницы.</value>
+  <comment>Whatever.</comment>
+</data>
+<data name="Emote.DontCare.NotMyProblem" xml:space="preserve">
+  <value>Не моя проблема.</value>
+  <comment>Not my problem.</comment>
+</data>
+<data name="EmoteName.Goodtogo" xml:space="preserve">
+  <value>можно идти</value>
+  <comment>good to go</comment>
+</data>
+<data name="Emote.GoodToGo.YoureGoodToGo" xml:space="preserve">
+  <value>Можешь идти.</value>
+  <comment>You're good to go.</comment>
+</data>
+<data name="Emote.GoodToGo.YoureAllGood" xml:space="preserve">
+  <value>У тебя всё в порядке.</value>
+  <comment>You're all good.</comment>
+</data>
+<data name="Emote.GoodToGo.YoureReadyToGo" xml:space="preserve">
+  <value>Можешь выдвигаться.</value>
+  <comment>You're ready to go.</comment>
+</data>
+<data name="Emote.GoodToGo.YoureAllSet" xml:space="preserve">
+  <value>Всё, готово.</value>
+  <comment>You're all set.</comment>
+</data>
+<data name="Emote.GoodToGo.GoodToGo" xml:space="preserve">
+  <value>Можно идти.</value>
+  <comment>Good to go.</comment>
 </data>
 <data name="GhostEvent.VehicleCrash.Title" xml:space="preserve">
   <value>КРУШЕНИЕ ТЕХНИКИ</value>
