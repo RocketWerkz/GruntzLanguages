@@ -52323,14 +52323,6 @@ The file is looked up beside this language file first, then under the game's Con
   <value>Aufheben</value>
   <comment>pick up</comment>
 </data>
-<data name="Def.Obj.Item.Spacecash.C1000.Counterfeit.DisplayName" xml:space="preserve">
-  <value>Dollar</value>
-  <comment>1000 dollars</comment>
-</data>
-<data name="Def.Obj.Item.Spacecash.C1000.Counterfeit.Verb.PickUp" xml:space="preserve">
-  <value>Aufheben</value>
-  <comment>pick up</comment>
-</data>
 <data name="Def.Obj.Item.Spacecash.C20.DisplayName" xml:space="preserve">
   <value>Dollar</value>
   <comment>dollars</comment>
