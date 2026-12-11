@@ -133,7 +133,7 @@ The file is looked up beside this language file first, then under the game's Con
   <value></value>
 </data>
 <data name="Language" xml:space="preserve">
-  <value>Turkish (Turkey)</value>
+  <value>Türkçe</value>
 </data>
 <data name="MainMenu.JoinTitle" xml:space="preserve">
   <value>OYUNA KATIL</value>
